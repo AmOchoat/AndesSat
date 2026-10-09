@@ -13,6 +13,7 @@
     xmlns:org.polarsys.capella.core.data.information="http://www.polarsys.org/capella/core/information/7.0.0"
     xmlns:org.polarsys.capella.core.data.information.datatype="http://www.polarsys.org/capella/core/information/datatype/7.0.0"
     xmlns:org.polarsys.capella.core.data.information.datavalue="http://www.polarsys.org/capella/core/information/datavalue/7.0.0"
+    xmlns:org.polarsys.capella.core.data.interaction="http://www.polarsys.org/capella/core/interaction/7.0.0"
     xmlns:org.polarsys.capella.core.data.la="http://www.polarsys.org/capella/core/la/7.0.0"
     xmlns:org.polarsys.capella.core.data.oa="http://www.polarsys.org/capella/core/oa/7.0.0"
     xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/7.0.0"
@@ -43,10 +44,207 @@
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalActivityPkg"
           id="07d2ff5f-cfa7-4077-b1d5-4800d3d73933" name="Operational Activities">
         <ownedOperationalActivities xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-            id="6fbc466d-a57a-4753-a490-e41d307e6689" name="Root Operational Activity"/>
+            id="6fbc466d-a57a-4753-a490-e41d307e6689" name="Root Operational Activity">
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="675e4dfe-9478-4932-9a5e-9965bb838ca3" name="Obtener y entregar imágenes">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="48dfda86-1442-426c-8892-3c2c9c3bf4a2" involved="#01d14351-c09e-405a-b491-5a42a62a7ef9"
+                source="#c4ef796d-46d7-431c-a998-5466effd0392" target="#4fc3a7d4-7907-4c4f-a198-99a383b3d11a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="4fc3a7d4-7907-4c4f-a198-99a383b3d11a" involved="#9c1e001c-5d07-4862-b4f0-8010469f8a0d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="c4ef796d-46d7-431c-a998-5466effd0392" involved="#9602a620-c19c-4ee1-b8e4-fe96a791deee"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="80ec20d5-b299-4a43-84fd-288266b05856" involved="#bc42ce0b-d603-40a0-b949-e97a8ce42c92"
+                source="#4fc3a7d4-7907-4c4f-a198-99a383b3d11a" target="#65a657f9-d8c0-452f-9b35-2a5abfbb7caa"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="65a657f9-d8c0-452f-9b35-2a5abfbb7caa" involved="#c43e5634-6777-4ff5-854c-479d63d66865"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="90c3ab01-f15f-4955-bb23-c3f22283a042" involved="#18830e5a-6920-42a3-ab06-1360c6fc5f75"
+                source="#65a657f9-d8c0-452f-9b35-2a5abfbb7caa" target="#d090f961-ba54-4f96-85b1-3f968afb3b90"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="d090f961-ba54-4f96-85b1-3f968afb3b90" involved="#0881fbfd-0287-4fec-9f24-df73eff16528"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="e36bfbbd-95c1-49e6-b6c4-9605e0d6ce46" involved="#ad319995-c987-4294-88c8-4a86db423393"
+                source="#d090f961-ba54-4f96-85b1-3f968afb3b90" target="#ca390033-c662-40b0-bd38-b9ac81f10fd7"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="ca390033-c662-40b0-bd38-b9ac81f10fd7" involved="#f3c4dbcc-4797-4fe8-b94b-3de009dffb59"/>
+          </ownedFunctionalChains>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="9602a620-c19c-4ee1-b8e4-fe96a791deee" name="Solicitar observación"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="f3c4dbcc-4797-4fe8-b94b-3de009dffb59" name="Explotar imágenes"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="9c1e001c-5d07-4862-b4f0-8010469f8a0d" name="Planificar adquisiciones"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="0881fbfd-0287-4fec-9f24-df73eff16528" name="Distribuir productos"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="c43e5634-6777-4ff5-854c-479d63d66865" name="Establecer contacto"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="01d14351-c09e-405a-b491-5a42a62a7ef9" name="Solicitud de observación"
+              target="#9c1e001c-5d07-4862-b4f0-8010469f8a0d" source="#9602a620-c19c-4ee1-b8e4-fe96a791deee"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="bc42ce0b-d603-40a0-b949-e97a8ce42c92" name="Plan de contacto" target="#c43e5634-6777-4ff5-854c-479d63d66865"
+              source="#9c1e001c-5d07-4862-b4f0-8010469f8a0d"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="18830e5a-6920-42a3-ab06-1360c6fc5f75" name="Imágenes" target="#0881fbfd-0287-4fec-9f24-df73eff16528"
+              source="#c43e5634-6777-4ff5-854c-479d63d66865"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="ad319995-c987-4294-88c8-4a86db423393" name="Productos" target="#f3c4dbcc-4797-4fe8-b94b-3de009dffb59"
+              source="#0881fbfd-0287-4fec-9f24-df73eff16528"/>
+        </ownedOperationalActivities>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
-          id="ecd318a5-1f25-42da-bf78-1aebc526dd7d" name="Operational Capabilities"/>
+          id="ecd318a5-1f25-42da-bf78-1aebc526dd7d" name="Operational Capabilities">
+        <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
+            id="8f32390e-898b-49ae-b568-4ee99c449e03" name="Proveer imágenes de observación del área de interés">
+          <ownedScenarios xsi:type="org.polarsys.capella.core.data.interaction:Scenario"
+              id="ee1b44d2-4555-47bc-a1bf-7e21d05fcce5" name="[OES] Proveer imágenes de observación del área de interés"
+              kind="INTERACTION">
+            <ownedInstanceRoles xsi:type="org.polarsys.capella.core.data.interaction:InstanceRole"
+                id="124fe40d-7234-4107-8716-27c47d896213" name="Usuario final de ciencia"
+                representedInstance="#d1243c76-29f1-434e-bf68-bbc6a5448d2c"/>
+            <ownedInstanceRoles xsi:type="org.polarsys.capella.core.data.interaction:InstanceRole"
+                id="ab8fac33-81cb-46d6-a5f2-8985cb93e52f" name="Operador de misión"
+                representedInstance="#aa89b1f5-3ee6-4e6f-a632-5cfc62265fb8"/>
+            <ownedInstanceRoles xsi:type="org.polarsys.capella.core.data.interaction:InstanceRole"
+                id="599d148b-e7bd-44fc-91d1-f18b2fdaf96e" name="Estación terrena"
+                representedInstance="#11de5b8a-2aec-49b4-8b6e-92fcf44989dd"/>
+            <ownedMessages xsi:type="org.polarsys.capella.core.data.interaction:SequenceMessage"
+                id="4504bc63-a628-4442-ae7f-6c502de1a80e" name="Solicitud de observación"
+                kind="ASYNCHRONOUS_CALL" sendingEnd="#3ffc891f-756e-4393-9ff3-cf50b397b56c"
+                receivingEnd="#4ecc8291-5c0e-46df-84bc-bbcfb919c92a"/>
+            <ownedMessages xsi:type="org.polarsys.capella.core.data.interaction:SequenceMessage"
+                id="1ef0e8e1-d664-4883-b879-4b810650ecd9" name="Plan de contacto"
+                kind="ASYNCHRONOUS_CALL" sendingEnd="#0813be34-4f78-4b6c-8db2-88042e68e0ed"
+                receivingEnd="#c2c60d4a-3f73-4135-9765-9caa94a0b380"/>
+            <ownedMessages xsi:type="org.polarsys.capella.core.data.interaction:SequenceMessage"
+                id="b92f32ed-afed-4968-97e0-822ba6aabeca" name="Imágenes" kind="ASYNCHRONOUS_CALL"
+                sendingEnd="#ba0ff451-6c4e-43cd-a359-87c3c561fc6b" receivingEnd="#3bdb7c96-04ba-4781-b74e-e95b685eccfb"/>
+            <ownedMessages xsi:type="org.polarsys.capella.core.data.interaction:SequenceMessage"
+                id="ac0302c1-3340-4651-a79b-3ef62585dee9" name="Productos" kind="ASYNCHRONOUS_CALL"
+                sendingEnd="#0e7cf9e1-490c-4766-b35e-6a104834fcb1" receivingEnd="#b54004bb-3c92-4941-a699-c8891db4cf94"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="a13dfd39-f6ac-4e95-a248-3256579441d8" name="Solicitar observación"
+                coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213" relatedAbstractFunction="#9602a620-c19c-4ee1-b8e4-fe96a791deee"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="4eb3b0e4-3cba-4333-8bdf-b04fbaed2f40" name="Solicitar observación"
+                coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213" relatedAbstractFunction="#9602a620-c19c-4ee1-b8e4-fe96a791deee"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="3ffc891f-756e-4393-9ff3-cf50b397b56c" name="Send Call Message Call"
+                coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213" event="#2bb9422a-3a66-4a3e-8026-4d15baa90da5"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="4ecc8291-5c0e-46df-84bc-bbcfb919c92a" name="Receive Call Message Call"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" event="#0b387c9b-b3b8-4ca5-9eea-314f9bbb562c"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="9ec77101-b03d-451f-aa28-97859b823a87" name="Planificar adquisiciones"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" relatedAbstractFunction="#9c1e001c-5d07-4862-b4f0-8010469f8a0d"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="8aea01e3-5dc6-4729-9d15-6796bd1ea6ef" name="Planificar adquisiciones"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" relatedAbstractFunction="#9c1e001c-5d07-4862-b4f0-8010469f8a0d"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="0813be34-4f78-4b6c-8db2-88042e68e0ed" name="Send Call Message Call"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" event="#03e9d862-aaf2-4409-8c6b-233ed9809b17"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="c2c60d4a-3f73-4135-9765-9caa94a0b380" name="Receive Call Message Call"
+                coveredInstanceRoles="#599d148b-e7bd-44fc-91d1-f18b2fdaf96e" event="#9b81f723-3867-40d9-9a36-a0175cf9ac5f"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEnd"
+                id="80321236-e091-4631-9496-6f9ec04122e2" name="endExec" coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f"
+                event="#614f1f60-da9c-4cda-91f9-d262bcede6e0"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEnd"
+                id="d9eff876-ae56-48ef-8121-4d59d84844b3" name="endExec" coveredInstanceRoles="#599d148b-e7bd-44fc-91d1-f18b2fdaf96e"
+                event="#852c3683-10f5-4a54-ba17-f61c4397f7b9"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="ba0ff451-6c4e-43cd-a359-87c3c561fc6b" name="Send Call Message Call"
+                coveredInstanceRoles="#599d148b-e7bd-44fc-91d1-f18b2fdaf96e" event="#afcddcc6-c2bb-4645-9bdc-efce82c9c691"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="3bdb7c96-04ba-4781-b74e-e95b685eccfb" name="Receive Call Message Call"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" event="#5adba342-e41e-4070-b2b2-18a30362dc13"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="f098a100-1768-43a4-8c4e-15fae945604f" name="Distribuir productos"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" relatedAbstractFunction="#0881fbfd-0287-4fec-9f24-df73eff16528"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="fafe399a-1d26-4190-8bc8-cee88de6b5bb" name="Distribuir productos"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" relatedAbstractFunction="#0881fbfd-0287-4fec-9f24-df73eff16528"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEnd"
+                id="faf04bad-8de5-46cc-b772-3ad6577097e2" name="endExec" coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f"
+                event="#dd7e84bd-d174-4996-b58a-93ed8fd26919"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="0e7cf9e1-490c-4766-b35e-6a104834fcb1" name="Send Call Message Call"
+                coveredInstanceRoles="#ab8fac33-81cb-46d6-a5f2-8985cb93e52f" event="#a37c0e20-37b5-41fe-ac5a-824b58fa809b"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:MessageEnd"
+                id="b54004bb-3c92-4941-a699-c8891db4cf94" name="Receive Call Message Call"
+                coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213" event="#d3422dd2-facd-491d-8446-53af5dfce08b"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="d6971a5e-c3d0-4235-b1bb-e67b12291712" name="Explotar imágenes"
+                coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213" relatedAbstractFunction="#f3c4dbcc-4797-4fe8-b94b-3de009dffb59"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:InteractionState"
+                id="57e61e75-3913-4380-89b4-1716dbb95b15" name="Explotar imágenes"
+                coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213" relatedAbstractFunction="#f3c4dbcc-4797-4fe8-b94b-3de009dffb59"/>
+            <ownedInteractionFragments xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEnd"
+                id="0e6d48b7-3860-4b0d-9f8c-4b76d15620a1" name="endExec" coveredInstanceRoles="#124fe40d-7234-4107-8716-27c47d896213"
+                event="#d87eff99-1fcd-402a-9e08-d0db17da0555"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:Execution"
+                id="6c42ecec-b0a1-4e80-94a1-4e22a6b0139f" start="#4ecc8291-5c0e-46df-84bc-bbcfb919c92a"
+                finish="#80321236-e091-4631-9496-6f9ec04122e2"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:Execution"
+                id="1f073cfd-f79c-4525-b49f-79851c33ec55" start="#c2c60d4a-3f73-4135-9765-9caa94a0b380"
+                finish="#d9eff876-ae56-48ef-8121-4d59d84844b3"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:Execution"
+                id="7177dfe9-f7d2-4ab8-b151-4aeb11ff92c3" start="#b54004bb-3c92-4941-a699-c8891db4cf94"
+                finish="#0e6d48b7-3860-4b0d-9f8c-4b76d15620a1"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:StateFragment"
+                id="5368a929-99d9-4ed3-8fdd-4d04408c6430" start="#a13dfd39-f6ac-4e95-a248-3256579441d8"
+                finish="#4eb3b0e4-3cba-4333-8bdf-b04fbaed2f40" relatedAbstractFunction="#9602a620-c19c-4ee1-b8e4-fe96a791deee"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:StateFragment"
+                id="e988bf72-577c-469c-a866-2bb2c85a8f57" start="#9ec77101-b03d-451f-aa28-97859b823a87"
+                finish="#8aea01e3-5dc6-4729-9d15-6796bd1ea6ef" relatedAbstractFunction="#9c1e001c-5d07-4862-b4f0-8010469f8a0d"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:StateFragment"
+                id="679c2334-8e8a-4041-ab02-59bc9d92af09" start="#f098a100-1768-43a4-8c4e-15fae945604f"
+                finish="#fafe399a-1d26-4190-8bc8-cee88de6b5bb" relatedAbstractFunction="#0881fbfd-0287-4fec-9f24-df73eff16528"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:StateFragment"
+                id="6fc9defb-4867-419b-9399-2abef8415a84" start="#d6971a5e-c3d0-4235-b1bb-e67b12291712"
+                finish="#57e61e75-3913-4380-89b4-1716dbb95b15" relatedAbstractFunction="#f3c4dbcc-4797-4fe8-b94b-3de009dffb59"/>
+            <ownedTimeLapses xsi:type="org.polarsys.capella.core.data.interaction:Execution"
+                id="04d7593d-605e-43c5-8c51-49d75e01a926" start="#3bdb7c96-04ba-4781-b74e-e95b685eccfb"
+                finish="#faf04bad-8de5-46cc-b772-3ad6577097e2"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventSentOperation"
+                id="2bb9422a-3a66-4a3e-8026-4d15baa90da5" operation="#01d14351-c09e-405a-b491-5a42a62a7ef9"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventReceiptOperation"
+                id="0b387c9b-b3b8-4ca5-9eea-314f9bbb562c" operation="#01d14351-c09e-405a-b491-5a42a62a7ef9"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEvent"
+                id="614f1f60-da9c-4cda-91f9-d262bcede6e0"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventSentOperation"
+                id="03e9d862-aaf2-4409-8c6b-233ed9809b17" operation="#bc42ce0b-d603-40a0-b949-e97a8ce42c92"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventReceiptOperation"
+                id="9b81f723-3867-40d9-9a36-a0175cf9ac5f" operation="#bc42ce0b-d603-40a0-b949-e97a8ce42c92"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEvent"
+                id="852c3683-10f5-4a54-ba17-f61c4397f7b9"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventSentOperation"
+                id="a37c0e20-37b5-41fe-ac5a-824b58fa809b" operation="#ad319995-c987-4294-88c8-4a86db423393"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventReceiptOperation"
+                id="d3422dd2-facd-491d-8446-53af5dfce08b" operation="#ad319995-c987-4294-88c8-4a86db423393"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEvent"
+                id="d87eff99-1fcd-402a-9e08-d0db17da0555"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventSentOperation"
+                id="afcddcc6-c2bb-4645-9bdc-efce82c9c691" operation="#18830e5a-6920-42a3-ab06-1360c6fc5f75"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:EventReceiptOperation"
+                id="5adba342-e41e-4070-b2b2-18a30362dc13" operation="#18830e5a-6920-42a3-ab06-1360c6fc5f75"/>
+            <ownedEvents xsi:type="org.polarsys.capella.core.data.interaction:ExecutionEvent"
+                id="dd7e84bd-d174-4996-b58a-93ed8fd26919"/>
+          </ownedScenarios>
+          <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
+              id="feda47ad-db5a-4986-bcbe-1f2bd1b11f74" involved="#a89abef7-eefb-401a-8e9d-19225289ae01"/>
+          <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
+              id="7be1ebdd-f2c3-4f56-b781-1d26d9058316" involved="#b06508cd-4f76-46c9-a366-e562649e78c2"/>
+          <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
+              id="9c6088b1-e5c7-48ef-be25-e8e9e16d72e5" involved="#ddc1c4d1-b9b8-4f37-95ba-3837b2ceeb59"/>
+          <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
+              id="5ed2cdd9-eab0-49e4-a0ad-051ecd2d03f2" involved="#2bd79e90-733c-4c9b-88ca-a052c1999ab5"/>
+          <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
+              id="5276e5c0-ca12-41a9-9a16-bc3d12b8884a" involved="#803ba132-e161-43f6-8ec3-078650d2cad4"/>
+        </ownedOperationalCapabilities>
+      </ownedAbstractCapabilityPkg>
       <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
           id="67335f82-aa3c-4e05-b66e-f3dc3e7b9c4b" name="Interfaces"/>
       <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
@@ -54,7 +252,55 @@
       <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="c4672809-cafd-457b-ada7-bb71d52fe4e1"
           name="Roles"/>
       <ownedEntityPkg xsi:type="org.polarsys.capella.core.data.oa:EntityPkg" id="da66c6f5-8b2d-42ed-a860-8c5570274cbb"
-          name="Operational Entities"/>
+          name="Operational Entities">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="d1243c76-29f1-434e-bf68-bbc6a5448d2c"
+            name="Usuario final de ciencia" abstractType="#a89abef7-eefb-401a-8e9d-19225289ae01"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="aa89b1f5-3ee6-4e6f-a632-5cfc62265fb8"
+            name="Operador de misión" abstractType="#b06508cd-4f76-46c9-a366-e562649e78c2"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="0c56ee00-a25e-428a-83ed-d2798d630b92"
+            name="Proveedor de lanzamiento" abstractType="#2bd79e90-733c-4c9b-88ca-a052c1999ab5"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="88f41b22-a1b6-41ca-b77e-85a6f3d09b6f"
+            name="Regulador de espectro" abstractType="#803ba132-e161-43f6-8ec3-078650d2cad4"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="13de8026-85d8-4302-9320-1f29b3fcfe52"
+            name="Segmento terreno" abstractType="#c85c9f49-3171-4663-bedf-3a7368b2078e"/>
+        <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="a89abef7-eefb-401a-8e9d-19225289ae01"
+            name="Usuario final de ciencia" actor="true" human="true">
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="b2f913c8-109d-4363-b2fa-3d5359325edc" targetElement="#9602a620-c19c-4ee1-b8e4-fe96a791deee"
+              sourceElement="#a89abef7-eefb-401a-8e9d-19225289ae01"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="df7ac9f2-e11f-4af5-aaf3-3b1cad8f13f6" targetElement="#f3c4dbcc-4797-4fe8-b94b-3de009dffb59"
+              sourceElement="#a89abef7-eefb-401a-8e9d-19225289ae01"/>
+        </ownedEntities>
+        <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="b06508cd-4f76-46c9-a366-e562649e78c2"
+            name="Operador de misión" actor="true" human="true">
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="61def704-04c1-4b15-9207-a642c4e4d8a6" targetElement="#9c1e001c-5d07-4862-b4f0-8010469f8a0d"
+              sourceElement="#b06508cd-4f76-46c9-a366-e562649e78c2"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="5259e3b1-394e-47a0-a52e-149212b01076" targetElement="#0881fbfd-0287-4fec-9f24-df73eff16528"
+              sourceElement="#b06508cd-4f76-46c9-a366-e562649e78c2"/>
+        </ownedEntities>
+        <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="2bd79e90-733c-4c9b-88ca-a052c1999ab5"
+            name="Proveedor de lanzamiento"/>
+        <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="803ba132-e161-43f6-8ec3-078650d2cad4"
+            name="Regulador de espectro"/>
+        <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="c85c9f49-3171-4663-bedf-3a7368b2078e"
+            name="Segmento terreno">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="fa749838-b89b-4524-ae23-54ab5a56eace"
+              name="Centro de control de misión" abstractType="#896b3353-5389-455f-82ba-3abf68880ebf"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="11de5b8a-2aec-49b4-8b6e-92fcf44989dd"
+              name="Estación terrena" abstractType="#ddc1c4d1-b9b8-4f37-95ba-3837b2ceeb59"/>
+          <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="896b3353-5389-455f-82ba-3abf68880ebf"
+              name="Centro de control de misión"/>
+          <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="ddc1c4d1-b9b8-4f37-95ba-3837b2ceeb59"
+              name="Estación terrena">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="fdbdeedd-daf5-4149-95cc-e2da4d6eed3f" targetElement="#c43e5634-6777-4ff5-854c-479d63d66865"
+                sourceElement="#ddc1c4d1-b9b8-4f37-95ba-3837b2ceeb59"/>
+          </ownedEntities>
+        </ownedEntities>
+      </ownedEntityPkg>
     </ownedArchitectures>
     <ownedArchitectures xsi:type="org.polarsys.capella.core.data.ctx:SystemAnalysis"
         id="e055d2f8-5681-4471-b9a6-fae23c288ee5" name="System Analysis">
