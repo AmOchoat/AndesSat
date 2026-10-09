@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Capella_Version_7.1.0-->
+<org.polarsys.capella.core.data.capellamodeller:Project xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:libraries="http://www.polarsys.org/capella/common/libraries/7.0.0"
+    xmlns:org.polarsys.capella.core.data.capellacommon="http://www.polarsys.org/capella/core/common/7.0.0"
+    xmlns:org.polarsys.capella.core.data.capellacore="http://www.polarsys.org/capella/core/core/7.0.0"
+    xmlns:org.polarsys.capella.core.data.capellamodeller="http://www.polarsys.org/capella/core/modeller/7.0.0"
+    xmlns:org.polarsys.capella.core.data.cs="http://www.polarsys.org/capella/core/cs/7.0.0"
+    xmlns:org.polarsys.capella.core.data.ctx="http://www.polarsys.org/capella/core/ctx/7.0.0"
+    xmlns:org.polarsys.capella.core.data.epbs="http://www.polarsys.org/capella/core/epbs/7.0.0"
+    xmlns:org.polarsys.capella.core.data.fa="http://www.polarsys.org/capella/core/fa/7.0.0"
+    xmlns:org.polarsys.capella.core.data.information="http://www.polarsys.org/capella/core/information/7.0.0"
+    xmlns:org.polarsys.capella.core.data.information.datatype="http://www.polarsys.org/capella/core/information/datatype/7.0.0"
+    xmlns:org.polarsys.capella.core.data.information.datavalue="http://www.polarsys.org/capella/core/information/datavalue/7.0.0"
+    xmlns:org.polarsys.capella.core.data.la="http://www.polarsys.org/capella/core/la/7.0.0"
+    xmlns:org.polarsys.capella.core.data.oa="http://www.polarsys.org/capella/core/oa/7.0.0"
+    xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/7.0.0"
+    id="fd9cf039-f3c1-4411-8321-288dcda18285"
+    name="AndesSat">
+  <ownedExtensions xsi:type="libraries:ModelInformation" id="4da46bf6-a601-4184-8c81-442a62ce6ef2"/>
+  <ownedEnumerationPropertyTypes xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyType"
+      id="80024e03-3c4a-4a2d-a975-c7aa71ce0c19" name="ProgressStatus">
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="f975fa3b-708e-4d3e-8aae-0e7fc2ed9285" name="DRAFT"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="47fc90d2-362c-42ac-91ca-58d60abe759d" name="TO_BE_REVIEWED"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="cf1f8ad8-a199-451f-aaca-b673444178f3" name="TO_BE_DISCUSSED"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="22f61d3d-2361-45fc-ad58-a3ab4eb424aa" name="REWORK_NECESSARY"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="5c0f989d-20a0-4662-b74d-232534ec8fb4" name="UNDER_REWORK"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="59f09172-67b6-4ad1-a24c-2e52a90a8548" name="REVIEWED_OK"/>
+  </ownedEnumerationPropertyTypes>
+  <keyValuePairs xsi:type="org.polarsys.capella.core.data.capellacore:KeyValue" id="1875f87a-8f49-4581-addf-f230920650de"
+      key="projectApproach" value="SingletonComponents"/>
+  <ownedModelRoots xsi:type="org.polarsys.capella.core.data.capellamodeller:SystemEngineering"
+      id="a033b697-0aa5-4ae9-987f-0abe4fa47bbe" name="AndesSat">
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.oa:OperationalAnalysis"
+        id="8cc56dc6-ff15-48ce-9632-2d5d6822db63" name="Operational Analysis">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalActivityPkg"
+          id="07d2ff5f-cfa7-4077-b1d5-4800d3d73933" name="Operational Activities">
+        <ownedOperationalActivities xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+            id="6fbc466d-a57a-4753-a490-e41d307e6689" name="Root Operational Activity"/>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
+          id="ecd318a5-1f25-42da-bf78-1aebc526dd7d" name="Operational Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="67335f82-aa3c-4e05-b66e-f3dc3e7b9c4b" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="19c4a620-ab75-4e4f-8a24-d2e13e381f8c" name="Data"/>
+      <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="c4672809-cafd-457b-ada7-bb71d52fe4e1"
+          name="Roles"/>
+      <ownedEntityPkg xsi:type="org.polarsys.capella.core.data.oa:EntityPkg" id="da66c6f5-8b2d-42ed-a860-8c5570274cbb"
+          name="Operational Entities"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.ctx:SystemAnalysis"
+        id="e055d2f8-5681-4471-b9a6-fae23c288ee5" name="System Analysis">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
+          id="239ee973-424a-40e1-9d4f-fe401c802cba" name="System Functions">
+        <ownedSystemFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
+            id="efbf624b-1495-453f-96e5-312dc9fac883" name="Root System Function">
+          <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+              id="edafbb0e-0c81-4f5e-ab2d-df98636bf904" targetElement="#6fbc466d-a57a-4753-a490-e41d307e6689"
+              sourceElement="#efbf624b-1495-453f-96e5-312dc9fac883"/>
+        </ownedSystemFunctions>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.ctx:CapabilityPkg"
+          id="56fc43b0-6102-4672-bfc1-516feed6d828" name="Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="bf88cc74-72df-4b21-bd96-23f361b3a645" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="e79c3a14-4c7b-48e6-9988-11b1ba54d7df" name="Data">
+        <ownedDataPkgs xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+            id="e9f21fd3-336b-49dc-90e8-b416fe72cec5" name="Predefined Types">
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:BooleanType"
+              id="ae10d898-366c-422e-a253-4b064edce35c" name="Boolean" visibility="PUBLIC">
+            <ownedLiterals xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralBooleanValue"
+                id="8c2d2052-5bad-4310-a79e-b0db0e94f3b8" name="True" abstractType="#ae10d898-366c-422e-a253-4b064edce35c"
+                value="true"/>
+            <ownedLiterals xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralBooleanValue"
+                id="bc4ac3c3-d594-4b62-85ad-639f81078e12" name="False" abstractType="#ae10d898-366c-422e-a253-4b064edce35c"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="c1ece499-c569-409e-a18f-aff61bd80a41" name="Byte" visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="8aaca365-594a-4a15-afca-f71e76aa38e5" name="" abstractType="#c1ece499-c569-409e-a18f-aff61bd80a41"
+                value="0"/>
+            <ownedMaxValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="3b63dc3c-7d4f-403f-95c2-ac3fb2b8aa92" name="" abstractType="#c1ece499-c569-409e-a18f-aff61bd80a41"
+                value="255"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:StringType"
+              id="f37d0b52-b802-4cfe-8548-3b39c2631e53" name="Char" visibility="PUBLIC">
+            <ownedMinLength xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="f7313958-d65f-4499-b5b5-8c6b5a494591" name="" abstractType="#bbe23f5c-9c3e-4ffa-b328-89e15be724fd"
+                value="1"/>
+            <ownedMaxLength xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="6d7b3ebb-8adb-4a47-bf33-230f6ef093e6" name="" abstractType="#bbe23f5c-9c3e-4ffa-b328-89e15be724fd"
+                value="1"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="d92e1ad7-15a4-41d2-af90-1ebd1e2669ba" name="Double" discrete="false"
+              visibility="PUBLIC" kind="FLOAT"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="feb0b693-58a5-4ef9-af9c-a00c56883feb" name="Float" discrete="false"
+              visibility="PUBLIC" kind="FLOAT"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="ddd25e31-ff1c-4ddc-bfb1-6ab335a4adf0" name="Hexadecimal" visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="85694985-b2fa-446e-9546-47947bb2de6f" name="" abstractType="#ddd25e31-ff1c-4ddc-bfb1-6ab335a4adf0"
+                value="0"/>
+            <ownedMaxValue xsi:type="org.polarsys.capella.core.data.information.datavalue:BinaryExpression"
+                id="1de83d9a-c428-49c8-b4cd-0e0fbfd82dbc" abstractType="#ddd25e31-ff1c-4ddc-bfb1-6ab335a4adf0"
+                operator="SUB">
+              <ownedLeftOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:BinaryExpression"
+                  id="4ce70e4c-971b-407f-9f39-cb100ad5bafe" operator="POW">
+                <ownedLeftOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                    id="82c485d5-c966-434b-9143-fcc21ef72ad7" value="2"/>
+                <ownedRightOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                    id="1b7a0aec-af95-4965-82eb-7917dc7a8b11" value="64"/>
+              </ownedLeftOperand>
+              <ownedRightOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                  id="5b0bca49-0378-4701-a656-12e830e1e86a" value="1"/>
+            </ownedMaxValue>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="c0530f24-68ac-442a-adbc-787864b7460a" name="Integer" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="65faf981-b913-4182-aba0-7ebc7cd13411" name="Long" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="bf894be7-e5de-46c6-ab05-e95915454a2e" name="LongLong" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="a8bb5895-24de-4f61-a4cd-0bd920ceeac6" name="Short" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:StringType"
+              id="e04e9c5a-959a-4c8b-aacd-b90367220166" name="String" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="3eb4afb4-9846-413f-9e54-5cbe68533ab9" name="UnsignedInteger" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="0370991a-30ef-49d4-b95e-6f15d9e6ee99" name="" abstractType="#3eb4afb4-9846-413f-9e54-5cbe68533ab9"
+                value="0"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="bbe23f5c-9c3e-4ffa-b328-89e15be724fd" name="UnsignedShort" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="41b5cc5c-eb69-4031-b8d2-3e09d2fe3725" name="" abstractType="#bbe23f5c-9c3e-4ffa-b328-89e15be724fd"
+                value="0"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="2b0fac97-562d-41a1-b4e2-fe2e34ef1feb" name="UnsignedLong" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="70ce1ff6-f038-4b7e-9d26-65d2f166acc4" name="" abstractType="#2b0fac97-562d-41a1-b4e2-fe2e34ef1feb"
+                value="0"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="35403028-4b55-4d03-9448-4cc55049cd9f" name="UnsignedLongLong" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="68a2cc2a-8752-4a44-9b65-76da87322bd1" name="" abstractType="#35403028-4b55-4d03-9448-4cc55049cd9f"
+                value="0"/>
+          </ownedDataTypes>
+        </ownedDataPkgs>
+      </ownedDataPkg>
+      <ownedSystemComponentPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemComponentPkg"
+          id="643adf53-f1e8-4fa3-a3dd-1809e812dd54" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="d6e94b77-fe83-4868-ade3-504a9eb7e1dd"
+            name="System" abstractType="#2ecc0689-9476-4eee-aebf-a48f4a39e8c5"/>
+        <ownedSystemComponents xsi:type="org.polarsys.capella.core.data.ctx:SystemComponent"
+            id="2ecc0689-9476-4eee-aebf-a48f4a39e8c5" name="System">
+          <ownedStateMachines xsi:type="org.polarsys.capella.core.data.capellacommon:StateMachine"
+              id="175b7637-cea9-4d24-9108-fbd1d0abc46d" name="System State Machine">
+            <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
+                id="61390ffd-12c5-4813-b99e-3f62a320b5fa" name="Default Region"/>
+          </ownedStateMachines>
+        </ownedSystemComponents>
+      </ownedSystemComponentPkg>
+      <ownedMissionPkg xsi:type="org.polarsys.capella.core.data.ctx:MissionPkg" id="e0894ae5-36f7-472b-92ac-96699fd35186"
+          name="Missions"/>
+      <ownedOperationalAnalysisRealizations xsi:type="org.polarsys.capella.core.data.ctx:OperationalAnalysisRealization"
+          id="b27a5e72-b980-4112-b1a2-a22cc7dcc3c2" targetElement="#8cc56dc6-ff15-48ce-9632-2d5d6822db63"
+          sourceElement="#e055d2f8-5681-4471-b9a6-fae23c288ee5"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.la:LogicalArchitecture"
+        id="69ddc489-cb38-4c94-a121-86c995d3d613" name="Logical Architecture">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.la:LogicalFunctionPkg"
+          id="eb989257-83a5-4805-b4b7-d77212e382e4" name="Logical Functions">
+        <ownedLogicalFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+            id="11358098-9487-4b19-a025-474843da75da" name="Root Logical Function">
+          <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+              id="179067a1-4ddb-42af-94af-debd14ff6649" targetElement="#efbf624b-1495-453f-96e5-312dc9fac883"
+              sourceElement="#11358098-9487-4b19-a025-474843da75da"/>
+        </ownedLogicalFunctions>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
+          id="b580920f-4238-4f8b-8ec4-491e94381cc9" name="Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="dba31b8d-1be1-4d80-8f48-71e8c9c084f5" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="14aa0927-04a9-4c2b-8dab-7cd2e323f968" name="Data"/>
+      <ownedLogicalComponentPkg xsi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg"
+          id="b633289f-c770-4754-923a-26e68d7117d1" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="b78bac3f-ffa1-45f3-820d-f9b69bfed855"
+            name="Logical System" abstractType="#23a6ce1f-ca1d-4621-9b61-3b2b2aec4dde"/>
+        <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+            id="23a6ce1f-ca1d-4621-9b61-3b2b2aec4dde" name="Logical System">
+          <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
+              id="eeb564c3-052a-420a-9967-89bad9b75278" targetElement="#2ecc0689-9476-4eee-aebf-a48f4a39e8c5"
+              sourceElement="#23a6ce1f-ca1d-4621-9b61-3b2b2aec4dde"/>
+        </ownedLogicalComponents>
+      </ownedLogicalComponentPkg>
+      <ownedSystemAnalysisRealizations xsi:type="org.polarsys.capella.core.data.la:SystemAnalysisRealization"
+          id="755d29d1-3ffc-42aa-af40-a4855bed36eb" targetElement="#e055d2f8-5681-4471-b9a6-fae23c288ee5"
+          sourceElement="#69ddc489-cb38-4c94-a121-86c995d3d613"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.pa:PhysicalArchitecture"
+        id="d026fd43-895e-470c-b4e2-3e8b4b141763" name="Physical Architecture">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.pa:PhysicalFunctionPkg"
+          id="1d33decd-2dd9-4b9d-9953-32da71e0c76d" name="Physical Functions">
+        <ownedPhysicalFunctions xsi:type="org.polarsys.capella.core.data.pa:PhysicalFunction"
+            id="b8ef9885-137d-47e7-9d24-3fa163690f1d" name="Root Physical Function">
+          <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+              id="a8df1fda-ff85-42aa-8621-8a9a7f599f85" targetElement="#11358098-9487-4b19-a025-474843da75da"
+              sourceElement="#b8ef9885-137d-47e7-9d24-3fa163690f1d"/>
+        </ownedPhysicalFunctions>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
+          id="bffa08ba-35dc-46d4-93e2-0d1b9ffc4a85" name="Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="c92fc04c-1abb-4ff3-a318-76ff5c3bf157" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="adc4d59d-f786-49e8-913b-3f139d5d2d60" name="Data"/>
+      <ownedPhysicalComponentPkg xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponentPkg"
+          id="0102f05e-1f2d-460a-a0bf-0fee29de8ed3" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="6e7f7cf9-e0ef-4345-b81d-1493d397973b"
+            name="Physical System" abstractType="#513d9236-5fe3-4873-9ca5-b7598d320343"/>
+        <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+            id="513d9236-5fe3-4873-9ca5-b7598d320343" name="Physical System">
+          <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
+              id="2975e8f7-b15b-49b0-ac7f-b195a98ffec8" targetElement="#23a6ce1f-ca1d-4621-9b61-3b2b2aec4dde"
+              sourceElement="#513d9236-5fe3-4873-9ca5-b7598d320343"/>
+        </ownedPhysicalComponents>
+      </ownedPhysicalComponentPkg>
+      <ownedLogicalArchitectureRealizations xsi:type="org.polarsys.capella.core.data.pa:LogicalArchitectureRealization"
+          id="533d8e77-d749-4a05-935d-76ce690f07d5" targetElement="#69ddc489-cb38-4c94-a121-86c995d3d613"
+          sourceElement="#d026fd43-895e-470c-b4e2-3e8b4b141763"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.epbs:EPBSArchitecture"
+        id="c9bb5386-0f35-4a0a-9362-69c3d00e71ea" name="EPBS Architecture">
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
+          id="159d1a7a-4e22-4734-8281-dc99992176b7" name="Capabilities"/>
+      <ownedConfigurationItemPkg xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItemPkg"
+          id="c34e2cf1-76e7-4760-b9b4-a94ba483d64e" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="3ddf01a7-7db5-4e72-8300-20b2c7da895e"
+            name="System" abstractType="#d1b835ca-d385-42a9-b818-82b2cccdc22f"/>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="d1b835ca-d385-42a9-b818-82b2cccdc22f" name="System" kind="SystemCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="c1e77b0b-8a40-457f-a592-bb3d173fbcb5" targetElement="#513d9236-5fe3-4873-9ca5-b7598d320343"
+              sourceElement="#d1b835ca-d385-42a9-b818-82b2cccdc22f"/>
+        </ownedConfigurationItems>
+      </ownedConfigurationItemPkg>
+      <ownedPhysicalArchitectureRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArchitectureRealization"
+          id="b93dfd8d-955f-4ccf-a11b-56528dcf467a" targetElement="#d026fd43-895e-470c-b4e2-3e8b4b141763"
+          sourceElement="#c9bb5386-0f35-4a0a-9362-69c3d00e71ea"/>
+    </ownedArchitectures>
+  </ownedModelRoots>
+</org.polarsys.capella.core.data.capellamodeller:Project>
