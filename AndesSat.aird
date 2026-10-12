@@ -20,7 +20,7 @@
         <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Mode%20State%20Machine']"/>
         <target xmi:type="org.polarsys.capella.core.data.capellacommon:Region" href="AndesSat.capella#e06b6cff-0a0c-41b4-8ee0-88611276dd99"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_M_ywsMUGEfGABfjmYN8Ntg" name="[ES] Adquirir y descargar imágenes" repPath="#_M_w7gMUGEfGABfjmYN8Ntg" changeId="1791677746173">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_M_ywsMUGEfGABfjmYN8Ntg" name="[ES] Adquirir y descargar imágenes" repPath="#_M_w7gMUGEfGABfjmYN8Ntg" changeId="1791766423756">
         <description xmi:type="description_1:SequenceDiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']"/>
         <target xmi:type="org.polarsys.capella.core.data.interaction:Scenario" href="AndesSat.capella#dcee2c3b-4dce-4052-abbc-889e70e540aa"/>
       </ownedRepresentationDescriptors>
@@ -28,7 +28,7 @@
         <description xmi:type="description_1:SequenceDiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Functional%20Scenario']"/>
         <target xmi:type="org.polarsys.capella.core.data.interaction:Scenario" href="AndesSat.capella#bb47ffe7-0a2a-483f-b994-49fd0cd95e03"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_Zc9-oMWsEfGABfjmYN8Ntg" name="[ES] Adquirir y descargar imágenes - físico" repPath="#_Zc8wgMWsEfGABfjmYN8Ntg" changeId="1791747966104">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_Zc9-oMWsEfGABfjmYN8Ntg" name="[ES] Adquirir y descargar imágenes - físico" repPath="#_Zc8wgMWsEfGABfjmYN8Ntg" changeId="1791767745317">
         <description xmi:type="description_1:SequenceDiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']"/>
         <target xmi:type="org.polarsys.capella.core.data.interaction:Scenario" href="AndesSat.capella#350a9b80-c675-4be9-82d1-13378d08cff3"/>
       </ownedRepresentationDescriptors>
@@ -47,7 +47,7 @@
         <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Component%20Breakdown']"/>
         <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponentPkg" href="AndesSat.capella#0102f05e-1f2d-460a-a0bf-0fee29de8ed3"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_RHY1MMUnEfGABfjmYN8Ntg" name="[PFBD] Funciones físicas" repPath="#_RHXnEMUnEfGABfjmYN8Ntg" changeId="1791690965244">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_RHY1MMUnEfGABfjmYN8Ntg" name="[PFBD] Funciones físicas" repPath="#_RHXnEMUnEfGABfjmYN8Ntg" changeId="1791767506535">
         <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Function%20Breakdown']"/>
         <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#b8ef9885-137d-47e7-9d24-3fa163690f1d"/>
       </ownedRepresentationDescriptors>
@@ -116,7 +116,7 @@
         <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg" href="AndesSat.capella#b633289f-c770-4754-923a-26e68d7117d1"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_q99j48T9EfGABfjmYN8Ntg" name="[LAB] Cadena Descarga" repPath="#_q98VkcT9EfGABfjmYN8Ntg" changeId="1791689582380">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_q99j48T9EfGABfjmYN8Ntg" name="[LAB] Cadena Descarga" repPath="#_q98VkcT9EfGABfjmYN8Ntg" changeId="1791765842659">
         <eAnnotations xmi:type="description:DAnnotation" uid="_q98VkMT9EfGABfjmYN8Ntg" source="https://www.polarsys.org/capella/dannotation/DesactivatedFilters">
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_q-DDQMT9EfGABfjmYN8Ntg" key="hide.computed.component.exchanges.filter" value="true"/>
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_q-DDQcT9EfGABfjmYN8Ntg" key="hide.computed.physical.links.filter" value="true"/>
@@ -124,7 +124,7 @@
         <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg" href="AndesSat.capella#b633289f-c770-4754-923a-26e68d7117d1"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_y9OgUMT9EfGABfjmYN8Ntg" name="[LAB] Cadena Adquisión" repPath="#_y9NSMMT9EfGABfjmYN8Ntg" changeId="1791689582380">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_y9OgUMT9EfGABfjmYN8Ntg" name="[LAB] Cadena Adquisión" repPath="#_y9NSMMT9EfGABfjmYN8Ntg" changeId="1791765792367">
         <eAnnotations xmi:type="description:DAnnotation" uid="_y9MrIMT9EfGABfjmYN8Ntg" source="https://www.polarsys.org/capella/dannotation/DesactivatedFilters">
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_y9QVgMT9EfGABfjmYN8Ntg" key="hide.computed.component.exchanges.filter" value="true"/>
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_y9QVgcT9EfGABfjmYN8Ntg" key="hide.computed.physical.links.filter" value="true"/>
@@ -10868,7 +10868,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MDYscsT-EfGABfjmYN8Ntg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_MDXeUcT-EfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MDXeUsT-EfGABfjmYN8Ntg" x="680" y="670" width="20" height="20"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MDXeUsT-EfGABfjmYN8Ntg" x="120" y="660" width="20" height="20"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_q9-LE8T9EfGABfjmYN8Ntg"/>
         <edges xmi:type="notation:Edge" xmi:id="_q9-LFMT9EfGABfjmYN8Ntg" type="4001" element="_q989EsT9EfGABfjmYN8Ntg" source="_q99kHcT9EfGABfjmYN8Ntg" target="_q99j7sT9EfGABfjmYN8Ntg">
@@ -12109,7 +12109,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_y9Ohp8T9EfGABfjmYN8Ntg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_y9OhqMT9EfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_y9OhqcT9EfGABfjmYN8Ntg" x="540" y="680" width="20" height="20"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_y9OhqcT9EfGABfjmYN8Ntg" x="120" y="660" width="20" height="20"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_y9OhqsT9EfGABfjmYN8Ntg"/>
         <edges xmi:type="notation:Edge" xmi:id="_y9Ohq8T9EfGABfjmYN8Ntg" type="4001" element="_y9N5fcT9EfGABfjmYN8Ntg" source="_y9OgisT9EfGABfjmYN8Ntg" target="_y9OgW8T9EfGABfjmYN8Ntg">
@@ -13447,7 +13447,7 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-CmEsUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_O-Aw5MUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-Aw5cUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-Aw5cUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_osTekMUHEfGABfjmYN8Ntg" type="3001" element="_osOmNMUHEfGABfjmYN8Ntg">
               <children xmi:type="notation:Node" xmi:id="_osTek8UHEfGABfjmYN8Ntg" type="5001">
@@ -13491,10 +13491,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0ITyYsUIEfGABfjmYN8Ntg" x="-45" y="20" width="100" height="30"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_yya9gcUIEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yya9gsUIEfGABfjmYN8Ntg" x="2" y="620" width="10" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yya9gsUIEfGABfjmYN8Ntg" x="2" y="553" width="10" height="70"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_O-AJ08UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-AJ1MUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-AJ1MUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_O-AJ18UGEfGABfjmYN8Ntg" type="3003" element="_O9SYIcUGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_O-AJ2MUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13524,7 +13524,7 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-EbQsUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_O-DNJ8UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-DNKMUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-DNKMUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_aaxSoMUHEfGABfjmYN8Ntg" type="3001" element="_aaBrwMUHEfGABfjmYN8Ntg">
               <children xmi:type="notation:Node" xmi:id="_aaxSo8UHEfGABfjmYN8Ntg" type="5001">
@@ -13557,10 +13557,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_bJ8s0sUHEfGABfjmYN8Ntg" x="362" y="20" width="100" height="30"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_13vvscUIEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_13vvssUIEfGABfjmYN8Ntg" x="2" y="710" width="10" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_13vvssUIEfGABfjmYN8Ntg" x="2" y="632" width="10" height="70"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_O-CmFMUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-CmFcUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O-CmFcUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_O-DNIMUGEfGABfjmYN8Ntg" type="3003" element="_O9RKAcUGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_O-DNIcUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13590,7 +13590,7 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xs14sUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_4XrnwcUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XrnwsUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XrnwsUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_fPZp0MUIEfGABfjmYN8Ntg" type="3001" element="_fPUKWMUIEfGABfjmYN8Ntg">
               <children xmi:type="notation:Node" xmi:id="_fPZp08UIEfGABfjmYN8Ntg" type="5001">
@@ -13612,10 +13612,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WHCzosUHEfGABfjmYN8Ntg" x="510" y="20" width="100" height="30"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_fPZp0cUIEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fPZp0sUIEfGABfjmYN8Ntg" x="2" y="350" width="10" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fPZp0sUIEfGABfjmYN8Ntg" x="2" y="324" width="10" height="70"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XrAt8UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XrAuMUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XrAuMUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_4XrAu8UGEfGABfjmYN8Ntg" type="3003" element="_4W9PA8UGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XrAvMUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13645,7 +13645,7 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XurEsUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_4Xtc98UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xtc-MUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xtc-MUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_12bWgMUHEfGABfjmYN8Ntg" type="3001" element="_12WeBsUHEfGABfjmYN8Ntg">
               <children xmi:type="notation:Node" xmi:id="_12b9kMUHEfGABfjmYN8Ntg" type="5001">
@@ -13689,10 +13689,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TU1xwsUHEfGABfjmYN8Ntg" x="670" y="20" width="100" height="30"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_lSM5wcUIEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lSM5wsUIEfGABfjmYN8Ntg" x="7" y="530" width="5" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lSM5wsUIEfGABfjmYN8Ntg" x="7" y="478" width="5" height="70"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4Xs15MUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xs15cUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xs15cUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_4Xtc8MUGEfGABfjmYN8Ntg" type="3003" element="_4W8n-sUGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4Xtc8cUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13722,7 +13722,7 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xv5MsUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_4XurH8UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XurIMUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XurIMUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_Zs8t4MUIEfGABfjmYN8Ntg" type="3001" element="_Zs2nYsUIEfGABfjmYN8Ntg">
               <children xmi:type="notation:Node" xmi:id="_Zs8t48UIEfGABfjmYN8Ntg" type="5001">
@@ -13744,10 +13744,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U8VUAsUHEfGABfjmYN8Ntg" x="830" y="20" width="100" height="30"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_Zs8t4cUIEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Zs8t4sUIEfGABfjmYN8Ntg" x="2" y="260" width="12" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Zs8t4sUIEfGABfjmYN8Ntg" x="2" y="246" width="12" height="70"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XurFMUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XurFcUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XurFcUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_4XurGMUGEfGABfjmYN8Ntg" type="3003" element="_4W8n88UGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XurGcUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13777,10 +13777,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XxHUsUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_4XwgR8UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XwgSMUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XwgSMUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4Xv5NMUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xv5NcUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4Xv5NcUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_4XwgQMUGEfGABfjmYN8Ntg" type="3003" element="_4W8A4cUGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XwgQcUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13810,7 +13810,7 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4X1YwsUGEfGABfjmYN8Ntg"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_4Xzjn8UGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XzjoMUGEfGABfjmYN8Ntg" x="2" y="830" width="10" height="10"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XzjoMUGEfGABfjmYN8Ntg" x="2" y="752" width="10" height="10"/>
             </children>
             <children xmi:type="notation:Node" xmi:id="_id8CYMUIEfGABfjmYN8Ntg" type="3001" element="_id2i7sUIEfGABfjmYN8Ntg">
               <children xmi:type="notation:Node" xmi:id="_id8CY8UIEfGABfjmYN8Ntg" type="5001">
@@ -13832,10 +13832,10 @@
                 <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xf6EAsUHEfGABfjmYN8Ntg" x="990" y="20" width="100" height="30"/>
               </children>
               <styles xmi:type="notation:ShapeStyle" xmi:id="_id8CYcUIEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_id8CYsUIEfGABfjmYN8Ntg" x="2" y="440" width="10" height="70"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_id8CYsUIEfGABfjmYN8Ntg" x="2" y="401" width="10" height="70"/>
             </children>
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XzjlMUGEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XzjlcUGEfGABfjmYN8Ntg" y="42" width="10" height="830"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4XzjlcUGEfGABfjmYN8Ntg" y="42" width="10" height="752"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_4XzjmMUGEfGABfjmYN8Ntg" type="3003" element="_4W8A6MUGEfGABfjmYN8Ntg">
             <styles xmi:type="notation:ShapeStyle" xmi:id="_4XzjmcUGEfGABfjmYN8Ntg" fontName="Segoe UI"/>
@@ -13873,7 +13873,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_12b9lsUHEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_12b9l8UHEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_12b9mMUHEfGABfjmYN8Ntg" points="[0, -140, 478, -26]$[-479, -140, -1, -26]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_12b9mMUHEfGABfjmYN8Ntg" points="[0, -111, 478, -26]$[-479, -111, -1, -26]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_12ckpsUHEfGABfjmYN8Ntg" id="(0.5,0.37383177570093457) custom"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_12ckp8UHEfGABfjmYN8Ntg" id="(0.5,0.37383177570093457) custom"/>
         </edges>
@@ -13889,7 +13889,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_Zs8t6cUIEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_Zs8t6sUIEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zs8t68UIEfGABfjmYN8Ntg" points="[0, 260, -120, 0]$[119, 260, -1, 0]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zs8t68UIEfGABfjmYN8Ntg" points="[0, 246, -120, 0]$[119, 246, -1, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bXHJoMUIEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bXHJocUIEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
         </edges>
@@ -13905,7 +13905,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_fPaQ5MUIEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_fPaQ5cUIEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fPaQ5sUIEfGABfjmYN8Ntg" points="[0, -117, 240, -39]$[-236, -117, 4, -39]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fPaQ5sUIEfGABfjmYN8Ntg" points="[0, -99, 240, -39]$[-236, -99, 4, -39]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fPaQ7cUIEfGABfjmYN8Ntg" id="(0.5,0.5624036979969184) custom"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fPaQ7sUIEfGABfjmYN8Ntg" id="(0.5,0.5624036979969184) custom"/>
         </edges>
@@ -13921,7 +13921,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_id8pdMUIEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_id8pdcUIEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_id8pdsUIEfGABfjmYN8Ntg" points="[0, -94, -360, -45]$[360, -94, 0, -45]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_id8pdsUIEfGABfjmYN8Ntg" points="[0, -83, -360, -45]$[360, -83, 0, -45]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_id8pfcUIEfGABfjmYN8Ntg" id="(0.5,0.6435935198821797) custom"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_id8pfsUIEfGABfjmYN8Ntg" id="(0.5,0.6435935198821797) custom"/>
         </edges>
@@ -13937,7 +13937,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_lSNg1MUIEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_lSNg1cUIEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lSNg1sUIEfGABfjmYN8Ntg" points="[0, 530, 240, 0]$[-243, 530, -3, 0]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lSNg1sUIEfGABfjmYN8Ntg" points="[0, 478, 240, 0]$[-243, 478, -3, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oBhmwMUIEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oBhmwcUIEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
         </edges>
@@ -13953,7 +13953,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_yybkkcUIEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_yybkksUIEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_yybkk8UIEfGABfjmYN8Ntg" points="[0, -29, -478, -55]$[478, -29, 0, -55]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_yybkk8UIEfGABfjmYN8Ntg" points="[0, -35, -478, -55]$[478, -35, 0, -55]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yybkmsUIEfGABfjmYN8Ntg" id="(0.5,0.7821380243572396) custom"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yybkm8UIEfGABfjmYN8Ntg" id="(0.5,0.7821380243572396) custom"/>
         </edges>
@@ -13969,7 +13969,7 @@
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_13wWwcUIEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_13wWwsUIEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_13wWw8UIEfGABfjmYN8Ntg" points="[0, 0, 709, -60]$[-705, 0, 4, -60]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_13wWw8UIEfGABfjmYN8Ntg" points="[0, -12, 709, -60]$[-705, -12, 4, -60]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_13wWysUIEfGABfjmYN8Ntg" id="(0.5,0.8558322411533421) custom"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_13wWy8UIEfGABfjmYN8Ntg" id="(0.5,0.8558322411533421) custom"/>
         </edges>
@@ -14012,12 +14012,12 @@
         <ownedBorderedNodes xmi:type="diagram:DNode" uid="_13ppIMUIEfGABfjmYN8Ntg" incomingEdges="_13reRMUIEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
           <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#6e625a18-05ea-4137-934b-68c5f8b9d93e"/>
           <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#6e625a18-05ea-4137-934b-68c5f8b9d93e"/>
-          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_134SkMUIEfGABfjmYN8Ntg" x="95" y="810" height="70" width="10"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_134SkMUIEfGABfjmYN8Ntg" x="95" y="732" height="70" width="10"/>
           <ownedBorderedNodes xmi:type="diagram:DNode" uid="_bJL30MUHEfGABfjmYN8Ntg" name="Distribuir productos" width="10" height="3" resizeKind="NSEW">
             <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#991b5518-6a14-427e-bca5-d8049a7f0a9c"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#991b5518-6a14-427e-bca5-d8049a7f0a9c"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.la:LogicalFunction" href="AndesSat.capella#fd2b8fc5-79b1-4fbf-8fdc-1998c0998aea"/>
-            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_bJMe4MUHEfGABfjmYN8Ntg" x="50" y="830" height="30" width="100"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_bJMe4MUHEfGABfjmYN8Ntg" x="50" y="752" height="30" width="100"/>
             <ownedStyle xmi:type="diagram:Square" uid="_bJL30cUHEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
               <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
             </ownedStyle>
@@ -14062,12 +14062,12 @@
         <ownedBorderedNodes xmi:type="diagram:DNode" uid="_fPUKWMUIEfGABfjmYN8Ntg" incomingEdges="_fPVYc8UIEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
           <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#ab6fbdf0-50dd-4879-a981-d2f961171ac7"/>
           <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#ab6fbdf0-50dd-4879-a981-d2f961171ac7"/>
-          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_fPg-kMUIEfGABfjmYN8Ntg" x="250" y="450" height="70" width="10"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_fPg-kMUIEfGABfjmYN8Ntg" x="250" y="424" height="70" width="10"/>
           <ownedBorderedNodes xmi:type="diagram:DNode" uid="_WGTz0MUHEfGABfjmYN8Ntg" name="Adquirir imagen" width="10" height="3" resizeKind="NSEW">
             <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#7be9f23b-11e8-4381-b65a-cdecb869892b"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#7be9f23b-11e8-4381-b65a-cdecb869892b"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.la:LogicalFunction" href="AndesSat.capella#9dbdf02e-e192-484e-8266-26c9eb86dc39"/>
-            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_WGUa4MUHEfGABfjmYN8Ntg" x="205" y="470" height="30" width="100"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_WGUa4MUHEfGABfjmYN8Ntg" x="205" y="444" height="30" width="100"/>
             <ownedStyle xmi:type="diagram:Square" uid="_WGTz0cUHEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
               <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
             </ownedStyle>
@@ -14131,12 +14131,12 @@
         <ownedBorderedNodes xmi:type="diagram:DNode" uid="_lSHaPcUIEfGABfjmYN8Ntg" incomingEdges="_lSIoZMUIEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
           <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#ae11d7f0-bf36-472b-9305-5e5091cea11a"/>
           <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#ae11d7f0-bf36-472b-9305-5e5091cea11a"/>
-          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_lSTncMUIEfGABfjmYN8Ntg" x="433" y="630" height="70" width="5"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_lSTncMUIEfGABfjmYN8Ntg" x="433" y="578" height="70" width="5"/>
           <ownedBorderedNodes xmi:type="diagram:DNode" uid="_TUInIMUHEfGABfjmYN8Ntg" name="Descargar telemetría e imágenes" width="10" height="3" resizeKind="NSEW">
             <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#f33d839a-b937-4379-8c7d-4c6ebfa2a087"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#f33d839a-b937-4379-8c7d-4c6ebfa2a087"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.la:LogicalFunction" href="AndesSat.capella#fec0c98e-04d9-44cc-bd66-8ec9eba1509e"/>
-            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_TUInI8UHEfGABfjmYN8Ntg" x="385" y="650" height="30" width="100"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_TUInI8UHEfGABfjmYN8Ntg" x="385" y="598" height="30" width="100"/>
             <ownedStyle xmi:type="diagram:Square" uid="_TUInIcUHEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
               <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
             </ownedStyle>
@@ -14181,12 +14181,12 @@
         <ownedBorderedNodes xmi:type="diagram:DNode" uid="_Zs2nYsUIEfGABfjmYN8Ntg" incomingEdges="_Zs3ObsUIEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
           <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#9e1b2439-9f6f-4e8b-a0ed-98358ffa47dd"/>
           <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#9e1b2439-9f6f-4e8b-a0ed-98358ffa47dd"/>
-          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ZtDbkMUIEfGABfjmYN8Ntg" x="609" y="360" height="70" width="12"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ZtDbkMUIEfGABfjmYN8Ntg" x="609" y="346" height="70" width="12"/>
           <ownedBorderedNodes xmi:type="diagram:DNode" uid="_U7niUMUHEfGABfjmYN8Ntg" name="Controlar actitud" width="10" height="3" resizeKind="NSEW">
             <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#107d3f5b-27ea-4994-bf5e-19595d7853cf"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#107d3f5b-27ea-4994-bf5e-19595d7853cf"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.la:LogicalFunction" href="AndesSat.capella#529705b9-65e2-42ca-930e-846f514c1123"/>
-            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_U7oJYMUHEfGABfjmYN8Ntg" x="565" y="380" height="30" width="100"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_U7oJYMUHEfGABfjmYN8Ntg" x="565" y="366" height="30" width="100"/>
             <ownedStyle xmi:type="diagram:Square" uid="_U7niUcUHEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
               <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
             </ownedStyle>
@@ -14231,12 +14231,12 @@
         <ownedBorderedNodes xmi:type="diagram:DNode" uid="_id2i7sUIEfGABfjmYN8Ntg" incomingEdges="_id3KAMUIEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
           <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#b4a87b25-c0ad-4014-919b-7755eb6bccb1"/>
           <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#b4a87b25-c0ad-4014-919b-7755eb6bccb1"/>
-          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ieElQMUIEfGABfjmYN8Ntg" x="790" y="540" height="70" width="10"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ieElQMUIEfGABfjmYN8Ntg" x="790" y="501" height="70" width="10"/>
           <ownedBorderedNodes xmi:type="diagram:DNode" uid="_XfJPAMUHEfGABfjmYN8Ntg" name="Almacenar datos de carga útil" width="10" height="3" resizeKind="NSEW">
             <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#91c60516-58f9-4f4e-9a15-ba0c3da35c4c"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#91c60516-58f9-4f4e-9a15-ba0c3da35c4c"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.la:LogicalFunction" href="AndesSat.capella#eb1b8ec0-80ea-488d-b9da-89ca310ad078"/>
-            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_XfJ2EMUHEfGABfjmYN8Ntg" x="745" y="560" height="30" width="100"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_XfJ2EMUHEfGABfjmYN8Ntg" x="745" y="521" height="30" width="100"/>
             <ownedStyle xmi:type="diagram:Square" uid="_XfJPAcUHEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
               <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
             </ownedStyle>
@@ -14331,12 +14331,12 @@
         <ownedBorderedNodes xmi:type="diagram:DNode" uid="_yyVd_MUIEfGABfjmYN8Ntg" incomingEdges="_yyWFFMUIEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
           <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#7de04280-d080-4cf1-8f5a-2007dbed334f"/>
           <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#7de04280-d080-4cf1-8f5a-2007dbed334f"/>
-          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_yyi5UMUIEfGABfjmYN8Ntg" x="1125" y="720" height="70" width="10"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_yyi5UMUIEfGABfjmYN8Ntg" x="1125" y="653" height="70" width="10"/>
           <ownedBorderedNodes xmi:type="diagram:DNode" uid="_0HlZoMUIEfGABfjmYN8Ntg" name="Establecer contacto" width="10" height="3" resizeKind="NSEW">
             <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#802ee704-1ddb-445c-91ad-d54c4b2b9b75"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#802ee704-1ddb-445c-91ad-d54c4b2b9b75"/>
             <semanticElements xmi:type="org.polarsys.capella.core.data.la:LogicalFunction" href="AndesSat.capella#89df8b97-eda0-4511-b84e-5b3c79fa3e71"/>
-            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_0HlZo8UIEfGABfjmYN8Ntg" x="1080" y="740" height="30" width="100"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_0HlZo8UIEfGABfjmYN8Ntg" x="1080" y="673" height="30" width="100"/>
             <ownedStyle xmi:type="diagram:Square" uid="_0HlZocUIEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
               <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
             </ownedStyle>
@@ -14389,7 +14389,7 @@
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#a75332c4-5732-4ae2-b7ca-601b78a12abf"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#777b0fa0-3f0d-4238-81a0-610c2bc91d0a"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#7f85eb15-4c42-469a-961b-0da0a2329044"/>
-      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_Zs6RoMUIEfGABfjmYN8Ntg" y="360" height="0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_Zs6RoMUIEfGABfjmYN8Ntg" y="346" height="0"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Zs31YMUIEfGABfjmYN8Ntg" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Zs31YcUIEfGABfjmYN8Ntg" showIcon="false"/>
@@ -14402,7 +14402,7 @@
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#a2155ca9-4801-4c7e-b5e6-00a308b2f000"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#e1c06692-7c8d-4691-b178-3049c9c1d8fd"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#416564f6-0d04-428b-93de-a6877f5e191d"/>
-      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_fPX0oMUIEfGABfjmYN8Ntg" y="450" height="0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_fPX0oMUIEfGABfjmYN8Ntg" y="424" height="0"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_fPVYdMUIEfGABfjmYN8Ntg" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_fPVYdcUIEfGABfjmYN8Ntg" showIcon="false"/>
@@ -14415,7 +14415,7 @@
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#a1829cb0-b559-4bb4-8138-6b0be23f4f51"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#2f9bb941-1f56-4661-9085-7e54099cdc7c"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#e5de27f5-a6fb-48e4-9391-12596b844c7f"/>
-      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_id5mIMUIEfGABfjmYN8Ntg" y="540" height="0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_id5mIMUIEfGABfjmYN8Ntg" y="501" height="0"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_id3w8MUIEfGABfjmYN8Ntg" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_id3w8cUIEfGABfjmYN8Ntg" showIcon="false"/>
@@ -14428,7 +14428,7 @@
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#04cad1fe-2fe6-42f9-b547-a998e4fa0248"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#5dd3a176-daca-4530-8c7e-8b1a3c197d9d"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#28616b55-8808-40f9-9d11-2ccd48cb5be6"/>
-      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_lSLEkMUIEfGABfjmYN8Ntg" y="630" height="0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_lSLEkMUIEfGABfjmYN8Ntg" y="578" height="0"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lSIoZcUIEfGABfjmYN8Ntg" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lSIoZsUIEfGABfjmYN8Ntg" showIcon="false"/>
@@ -14441,7 +14441,7 @@
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#2309f574-dbc5-4b6f-b041-097d7c202451"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#0d159e58-3ab0-44f8-b382-b373e5985588"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#b2e47abb-0f56-4441-acf9-ec74501a71b1"/>
-      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_yyYhQMUIEfGABfjmYN8Ntg" y="720" height="0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_yyYhQMUIEfGABfjmYN8Ntg" y="653" height="0"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_yyWFFcUIEfGABfjmYN8Ntg" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_yyWFFsUIEfGABfjmYN8Ntg" showIcon="false"/>
@@ -14454,7 +14454,7 @@
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#8abd0b08-9d9a-40a2-843f-72327261a52a"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#19264f5b-38a6-44f0-b8a5-cc09f3b94f28"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#d51f3b9d-14d7-4b62-b7b9-9c5db97073df"/>
-      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_13t6gMUIEfGABfjmYN8Ntg" y="810" height="0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_13t6gMUIEfGABfjmYN8Ntg" y="732" height="0"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_13reRcUIEfGABfjmYN8Ntg" strokeColor="0,0,0">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_13reRsUIEfGABfjmYN8Ntg" showIcon="false"/>
@@ -16695,7 +16695,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHeU4sUnEfGABfjmYN8Ntg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_RHdt1sUnEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHdt18UnEfGABfjmYN8Ntg" x="406" y="270"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHdt18UnEfGABfjmYN8Ntg" x="380" y="270" width="130" height="70"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_RHdt2sUnEfGABfjmYN8Ntg" type="2001" element="_RHb4hcUnEfGABfjmYN8Ntg">
           <children xmi:type="notation:Node" xmi:id="_RHeUwMUnEfGABfjmYN8Ntg" type="5002">
@@ -16706,7 +16706,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHeU5cUnEfGABfjmYN8Ntg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_RHdt28UnEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHdt3MUnEfGABfjmYN8Ntg" x="390" y="400"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHdt3MUnEfGABfjmYN8Ntg" x="380" y="380" width="130" height="70"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_RHaDUsUnEfGABfjmYN8Ntg"/>
         <edges xmi:type="notation:Edge" xmi:id="_RHe70MUnEfGABfjmYN8Ntg" type="4001" element="_RHb4iMUnEfGABfjmYN8Ntg" source="_RHdtt8UnEfGABfjmYN8Ntg" target="_RHdtssUnEfGABfjmYN8Ntg">
@@ -16791,17 +16791,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_RHgxAsUnEfGABfjmYN8Ntg" type="4001" element="_RHcflMUnEfGABfjmYN8Ntg" source="_RHdt2sUnEfGABfjmYN8Ntg" target="_RHdt1cUnEfGABfjmYN8Ntg">
           <children xmi:type="notation:Node" xmi:id="_RHgxBsUnEfGABfjmYN8Ntg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHgxB8UnEfGABfjmYN8Ntg" x="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHgxB8UnEfGABfjmYN8Ntg" x="4" y="-4"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_RHgxCMUnEfGABfjmYN8Ntg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHgxCcUnEfGABfjmYN8Ntg" x="2" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHgxCcUnEfGABfjmYN8Ntg" x="-5" y="10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_RHgxCsUnEfGABfjmYN8Ntg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHgxC8UnEfGABfjmYN8Ntg" x="-2" y="-2"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RHgxC8UnEfGABfjmYN8Ntg" x="-6" y="-2"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_RHgxA8UnEfGABfjmYN8Ntg" routing="Tree" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_RHgxBMUnEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_RHgxBcUnEfGABfjmYN8Ntg" points="[0, -35, 1, 95]$[0, -79, 1, 51]$[-1, -79, 0, 51]$[-1, -95, 0, 35]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_RHgxBcUnEfGABfjmYN8Ntg" points="[0, -35, 0, 75]$[0, -59, 0, 51]$[0, -59, 0, 51]$[0, -75, 0, 35]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RHgxDMUnEfGABfjmYN8Ntg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RHgxDcUnEfGABfjmYN8Ntg" id="(0.5,0.5)"/>
         </edges>
@@ -18671,12 +18671,977 @@
   <sequence:SequenceDDiagram uid="_Zc8wgMWsEfGABfjmYN8Ntg">
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_ZdAa4MWsEfGABfjmYN8Ntg" source="GMF_DIAGRAMS">
       <data xmi:type="notation:Diagram" xmi:id="_ZdAa4cWsEfGABfjmYN8Ntg" type="Sirius" element="_Zc8wgMWsEfGABfjmYN8Ntg" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_8ikdIMWxEfGABfjmYN8Ntg" type="2001" element="_8iQUFsWxEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_8ikdI8WxEfGABfjmYN8Ntg" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_8ikdJMWxEfGABfjmYN8Ntg" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_8ilENcWxEfGABfjmYN8Ntg" type="3001" element="_8iQ7IsWxEfGABfjmYN8Ntg">
+            <children xmi:type="notation:Node" xmi:id="_8ilEOMWxEfGABfjmYN8Ntg" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_8ilEOcWxEfGABfjmYN8Ntg" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_8ilEPcWxEfGABfjmYN8Ntg" type="3003" element="_8iQ7I8WxEfGABfjmYN8Ntg">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_8ilEPsWxEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ilEP8WxEfGABfjmYN8Ntg"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_8ilEQMWxEfGABfjmYN8Ntg" type="3001" element="_8iQ7JMWxEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_8ilrQMWxEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_8ilrQcWxEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_8imSUMWxEfGABfjmYN8Ntg" type="3005" element="_8iQ7JcWxEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_8imSUcWxEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8imSUsWxEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_8ilEQcWxEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ilEQsWxEfGABfjmYN8Ntg" x="2" y="745" width="10" height="10"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_S8DyMMWzEfGABfjmYN8Ntg" type="3001" element="_S772bsWzEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_S8DyM8WzEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_S8DyNMWzEfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_S8DyNcWzEfGABfjmYN8Ntg" type="3003" element="_S772b8WzEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_S8DyNsWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8DyN8WzEfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_8i9pQMWyEfGABfjmYN8Ntg" type="3001" element="_8ikAoMWyEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_8i9pQ8WyEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_8i9pRMWyEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_8i-QUMWyEfGABfjmYN8Ntg" type="3003" element="_8iknsMWyEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_8i-QUcWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8i-QUsWyEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_8i9pQcWyEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8i9pQsWyEfGABfjmYN8Ntg" x="295" y="16" width="100" height="45"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_S8DyMcWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8DyMsWzEfGABfjmYN8Ntg" x="2" y="67" width="10" height="79"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_cFWcgMW0EfGABfjmYN8Ntg" type="3001" element="_cFN5tsW0EfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_cFXDkMW0EfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_cFXDkcW0EfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_cFXDksW0EfGABfjmYN8Ntg" type="3003" element="_cFN5t8W0EfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_cFXDk8W0EfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cFXDlMW0EfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_dbkBgMW0EfGABfjmYN8Ntg" type="3001" element="_dbMOEMW0EfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_dbkBg8W0EfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_dbkBhMW0EfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_dbkBhcW0EfGABfjmYN8Ntg" type="3003" element="_dbMOEcW0EfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_dbkBhsW0EfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dbkBh8W0EfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_dbkBgcW0EfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dbkBgsW0EfGABfjmYN8Ntg" x="-45" y="11" width="100" height="30"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_cFWcgcW0EfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cFWcgsW0EfGABfjmYN8Ntg" x="2" y="556" width="10" height="54"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_8ilENsWxEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ilEN8WxEfGABfjmYN8Ntg" y="42" width="10" height="745"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_8ilEOsWxEfGABfjmYN8Ntg" type="3003" element="_8iQ7IMWxEfGABfjmYN8Ntg">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_8ilEO8WxEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ilEPMWxEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_8ikdIcWxEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ikdIsWxEfGABfjmYN8Ntg" x="169" y="50" width="100" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_8ilEMMWxEfGABfjmYN8Ntg" type="2001" element="_8iPtAMWxEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_8ilEM8WxEfGABfjmYN8Ntg" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_8ilENMWxEfGABfjmYN8Ntg" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_8imSU8WxEfGABfjmYN8Ntg" type="3001" element="_8iQUEsWxEfGABfjmYN8Ntg">
+            <children xmi:type="notation:Node" xmi:id="_8im5YMWxEfGABfjmYN8Ntg" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_8im5YcWxEfGABfjmYN8Ntg" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_8im5ZcWxEfGABfjmYN8Ntg" type="3003" element="_8iQUE8WxEfGABfjmYN8Ntg">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_8im5ZsWxEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8im5Z8WxEfGABfjmYN8Ntg"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_8im5aMWxEfGABfjmYN8Ntg" type="3001" element="_8iQUFMWxEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_8im5a8WxEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_8im5bMWxEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_8ingcMWxEfGABfjmYN8Ntg" type="3005" element="_8iQUFcWxEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_8ingccWxEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ingcsWxEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_8im5acWxEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8im5asWxEfGABfjmYN8Ntg" x="2" y="745" width="10" height="10"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="__BjyoMWyEfGABfjmYN8Ntg" type="3001" element="__BKKAMWyEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="__BkZsMWyEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="__BkZscWyEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="__BkZssWyEfGABfjmYN8Ntg" type="3003" element="__BKKAcWyEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="__BkZs8WyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BkZtMWyEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="__BjyocWyEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__BjyosWyEfGABfjmYN8Ntg" x="2" y="10" width="100" height="48"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ghLuoMW0EfGABfjmYN8Ntg" type="3001" element="_ghDy3cW0EfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_ghLuo8W0EfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_ghLupMW0EfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_ghLupcW0EfGABfjmYN8Ntg" type="3003" element="_ghDy3sW0EfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_ghLupsW0EfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ghLup8W0EfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_F9wvwMWzEfGABfjmYN8Ntg" type="3001" element="_F9aKcMWzEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_F9wvw8WzEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_F9wvxMWzEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_F9wvxcWzEfGABfjmYN8Ntg" type="3003" element="_F9aKccWzEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_F9wvxsWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F9wvx8WzEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_F9wvwcWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_F9wvwsWzEfGABfjmYN8Ntg" x="50" y="11" width="100" height="44"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ghLuocW0EfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ghLuosW0EfGABfjmYN8Ntg" x="2" y="630" width="10" height="65"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_8imSVMWxEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8imSVcWxEfGABfjmYN8Ntg" y="42" width="10" height="745"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_8im5YsWxEfGABfjmYN8Ntg" type="3003" element="_8iQUEMWxEfGABfjmYN8Ntg">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_8im5Y8WxEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8im5ZMWxEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_8ilEMcWxEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8ilEMsWxEfGABfjmYN8Ntg" x="50" y="50" width="100" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_zWc2YMWyEfGABfjmYN8Ntg" type="2001" element="_zWHfN8WyEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_zWc2Y8WyEfGABfjmYN8Ntg" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_zWc2ZMWyEfGABfjmYN8Ntg" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWddf8WyEfGABfjmYN8Ntg" type="3001" element="_zWHfOsWyEfGABfjmYN8Ntg">
+            <children xmi:type="notation:Node" xmi:id="_zWddgsWyEfGABfjmYN8Ntg" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_zWddg8WyEfGABfjmYN8Ntg" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWddh8WyEfGABfjmYN8Ntg" type="3003" element="_zWHfO8WyEfGABfjmYN8Ntg">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWddiMWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWddicWyEfGABfjmYN8Ntg"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWeEgMWyEfGABfjmYN8Ntg" type="3001" element="_zWHfPMWyEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_zWeEg8WyEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_zWeEhMWyEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_zWerkMWyEfGABfjmYN8Ntg" type="3005" element="_zWHfPcWyEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_zWerkcWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWerksWyEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWeEgcWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWeEgsWyEfGABfjmYN8Ntg" x="2" y="745" width="10" height="10"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_mNF-AMWzEfGABfjmYN8Ntg" type="3001" element="_mM-pX8WzEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_mNF-A8WzEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_mNF-BMWzEfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_mNGlEMWzEfGABfjmYN8Ntg" type="3003" element="_mM-pYMWzEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_mNGlEcWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mNGlEsWzEfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_ASlVoMWzEfGABfjmYN8Ntg" type="3001" element="_ASM7IMWzEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_ASlVo8WzEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_ASlVpMWzEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_ASmjwMWzEfGABfjmYN8Ntg" type="3003" element="_ASM7IcWzEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_ASmjwcWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ASmjwsWzEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_ASlVocWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ASlVosWzEfGABfjmYN8Ntg" x="470" y="10" width="100" height="45"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_mNF-AcWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mNF-AsWzEfGABfjmYN8Ntg" x="2" y="254" width="10" height="68"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWddgMWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWddgcWyEfGABfjmYN8Ntg" y="42" width="10" height="745"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWddhMWyEfGABfjmYN8Ntg" type="3003" element="_zWHfOMWyEfGABfjmYN8Ntg">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWddhcWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWddhsWyEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_zWc2YcWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWc2YsWyEfGABfjmYN8Ntg" x="445" y="50" width="150" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_zWddcMWyEfGABfjmYN8Ntg" type="2001" element="_zWHfMMWyEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_zWddc8WyEfGABfjmYN8Ntg" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_zWdddMWyEfGABfjmYN8Ntg" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWerk8WyEfGABfjmYN8Ntg" type="3001" element="_zWHfM8WyEfGABfjmYN8Ntg">
+            <children xmi:type="notation:Node" xmi:id="_zWfSoMWyEfGABfjmYN8Ntg" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_zWfSocWyEfGABfjmYN8Ntg" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWfSpcWyEfGABfjmYN8Ntg" type="3003" element="_zWHfNMWyEfGABfjmYN8Ntg">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWfSpsWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWfSp8WyEfGABfjmYN8Ntg"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWfSqMWyEfGABfjmYN8Ntg" type="3001" element="_zWHfNcWyEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_zWfSq8WyEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_zWfSrMWyEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_zWf5sMWyEfGABfjmYN8Ntg" type="3005" element="_zWHfNsWyEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_zWf5scWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWf5ssWyEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWfSqcWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWfSqsWyEfGABfjmYN8Ntg" x="2" y="745" width="10" height="10"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_MjR1wMW0EfGABfjmYN8Ntg" type="3001" element="_MjKhAMW0EfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_MjR1w8W0EfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_MjR1xMW0EfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_MjR1xcW0EfGABfjmYN8Ntg" type="3003" element="_MjKhAcW0EfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_MjR1xsW0EfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MjR1x8W0EfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_BYt3QMWzEfGABfjmYN8Ntg" type="3001" element="_BYWq4MWzEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_BYt3Q8WzEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_BYt3RMWzEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_BYueUMWzEfGABfjmYN8Ntg" type="3003" element="_BYWq4cWzEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_BYueUcWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BYueUsWzEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_BYt3QcWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BYt3QsWzEfGABfjmYN8Ntg" x="630" y="16" width="100" height="43"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_MjR1wcW0EfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MjR1wsW0EfGABfjmYN8Ntg" x="2" y="408" width="10" height="73"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWerlMWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWerlcWyEfGABfjmYN8Ntg" y="42" width="10" height="745"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWfSosWyEfGABfjmYN8Ntg" type="3003" element="_zWHfMcWyEfGABfjmYN8Ntg">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWfSo8WyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWfSpMWyEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_zWddccWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWddcsWyEfGABfjmYN8Ntg" x="605" y="50" width="150" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_zWdddcWyEfGABfjmYN8Ntg" type="2001" element="_zWG4IsWyEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_zWddeMWyEfGABfjmYN8Ntg" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_zWddecWyEfGABfjmYN8Ntg" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWf5s8WyEfGABfjmYN8Ntg" type="3001" element="_zWG4JcWyEfGABfjmYN8Ntg">
+            <children xmi:type="notation:Node" xmi:id="_zWggwMWyEfGABfjmYN8Ntg" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_zWggwcWyEfGABfjmYN8Ntg" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWggxcWyEfGABfjmYN8Ntg" type="3003" element="_zWG4JsWyEfGABfjmYN8Ntg">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWggxsWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWggx8WyEfGABfjmYN8Ntg"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWggyMWyEfGABfjmYN8Ntg" type="3001" element="_zWG4J8WyEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_zWggy8WyEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_zWggzMWyEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_zWhH0MWyEfGABfjmYN8Ntg" type="3005" element="_zWG4KMWyEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_zWhH0cWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWhH0sWyEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWggycWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWggysWyEfGABfjmYN8Ntg" x="2" y="745" width="10" height="10"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_X4aXcMWzEfGABfjmYN8Ntg" type="3001" element="_X4TCtsWzEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_X4a-gMWzEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_X4a-gcWzEfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_X4a-gsWzEfGABfjmYN8Ntg" type="3003" element="_X4TCt8WzEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_X4a-g8WzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_X4a-hMWzEfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_CdJIsMWzEfGABfjmYN8Ntg" type="3001" element="_CcwHIMWzEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_CdJIs8WzEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_CdJItMWzEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_CdJItcWzEfGABfjmYN8Ntg" type="3003" element="_CcwuMMWzEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_CdJItsWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CdJIt8WzEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_CdJIscWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CdJIssWzEfGABfjmYN8Ntg" x="768" y="16" width="100" height="42"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_X4aXccWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_X4aXcsWzEfGABfjmYN8Ntg" x="2" y="159" width="10" height="83"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ZGznwMW0EfGABfjmYN8Ntg" type="3001" element="_ZGrr-MW0EfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_ZG0O0MW0EfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_ZG0O0cW0EfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_ZG0O0sW0EfGABfjmYN8Ntg" type="3003" element="_ZGrr-cW0EfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_ZG0O08W0EfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZG0O1MW0EfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_Hq4_8MWzEfGABfjmYN8Ntg" type="3001" element="_HqiaoMWzEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_Hq5nAMWzEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_Hq5nAcWzEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_Hq5nAsWzEfGABfjmYN8Ntg" type="3003" element="_HqiaocWzEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_Hq5nA8WzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Hq5nBMWzEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_Hq4_8cWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Hq4_8sWzEfGABfjmYN8Ntg" x="310" y="9" width="100" height="30"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ZGznwcW0EfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZGznwsW0EfGABfjmYN8Ntg" x="2" y="493" width="10" height="51"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWf5tMWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWf5tcWyEfGABfjmYN8Ntg" y="42" width="10" height="745"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWggwsWyEfGABfjmYN8Ntg" type="3003" element="_zWG4I8WyEfGABfjmYN8Ntg">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWggw8WyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWggxMWyEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_zWdddsWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWddd8WyEfGABfjmYN8Ntg" x="285" y="50" width="150" height="50"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_zWddesWyEfGABfjmYN8Ntg" type="2001" element="_zWGREMWyEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_zWddfcWyEfGABfjmYN8Ntg" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_zWddfsWyEfGABfjmYN8Ntg" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWhH08WyEfGABfjmYN8Ntg" type="3001" element="_zWGRE8WyEfGABfjmYN8Ntg">
+            <children xmi:type="notation:Node" xmi:id="_zWhH1sWyEfGABfjmYN8Ntg" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_zWhH18WyEfGABfjmYN8Ntg" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWhu48WyEfGABfjmYN8Ntg" type="3003" element="_zWGRFMWyEfGABfjmYN8Ntg">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWhu5MWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWhu5cWyEfGABfjmYN8Ntg"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_zWhu5sWyEfGABfjmYN8Ntg" type="3001" element="_zWG4IMWyEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_zWhu6cWyEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_zWhu6sWyEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_zWiV8MWyEfGABfjmYN8Ntg" type="3005" element="_zWG4IcWyEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_zWiV8cWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWiV8sWyEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_zWhu58WyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWhu6MWyEfGABfjmYN8Ntg" x="2" y="745" width="10" height="10"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ri9PcMWzEfGABfjmYN8Ntg" type="3001" element="_ri16sMWzEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_ri9Pc8WzEfGABfjmYN8Ntg" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_ri9PdMWzEfGABfjmYN8Ntg" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_ri9PdcWzEfGABfjmYN8Ntg" type="3003" element="_ri16scWzEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_ri9PdsWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ri9Pd8WzEfGABfjmYN8Ntg"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_DX9yMMWzEfGABfjmYN8Ntg" type="3001" element="_DXml0MWzEfGABfjmYN8Ntg">
+                <children xmi:type="notation:Node" xmi:id="_DX9yM8WzEfGABfjmYN8Ntg" type="5001">
+                  <layoutConstraint xmi:type="notation:Location" xmi:id="_DX9yNMWzEfGABfjmYN8Ntg" y="5"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_DX9yNcWzEfGABfjmYN8Ntg" type="3003" element="_DXml0cWzEfGABfjmYN8Ntg">
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_DX9yNsWzEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DX9yN8WzEfGABfjmYN8Ntg"/>
+                </children>
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_DX9yMcWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DX9yMsWzEfGABfjmYN8Ntg" x="810" y="17" width="100" height="38"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ri9PccWzEfGABfjmYN8Ntg" fontColor="3038217" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ri9PcsWzEfGABfjmYN8Ntg" x="2" y="331" width="9" height="70"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWhH1MWyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWhH1cWyEfGABfjmYN8Ntg" y="42" width="10" height="745"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zWhu4MWyEfGABfjmYN8Ntg" type="3003" element="_zWGREcWyEfGABfjmYN8Ntg">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_zWhu4cWyEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWhu4sWyEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_zWdde8WyEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zWddfMWyEfGABfjmYN8Ntg" x="785" y="50" width="150" height="50"/>
+        </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_ZdAa4sWsEfGABfjmYN8Ntg"/>
+        <edges xmi:type="notation:Edge" xmi:id="_S8EZQMWzEfGABfjmYN8Ntg" type="4001" element="_S78dg8WzEfGABfjmYN8Ntg" source="_8imSU8WxEfGABfjmYN8Ntg" target="_S8DyMMWzEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_S8EZRMWzEfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8EZRcWzEfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_S8EZRsWzEfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8EZR8WzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_S8EZSMWzEfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_S8EZScWzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_S8EZQcWzEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_S8EZQsWzEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_S8EZQ8WzEfGABfjmYN8Ntg" points="[0, -157, -141, -24]$[141, -157, 0, -24]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_S8EZSsWzEfGABfjmYN8Ntg" id="(0.5,0.3) custom"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_S8EZS8WzEfGABfjmYN8Ntg" id="(0.5,0.3) custom"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_X4a-hcWzEfGABfjmYN8Ntg" type="4001" element="_X4TCycWzEfGABfjmYN8Ntg" source="_8ilENcWxEfGABfjmYN8Ntg" target="_X4aXcMWzEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_X4a-icWzEfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_X4a-isWzEfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_X4a-i8WzEfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_X4a-jMWzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_X4a-jcWzEfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_X4a-jsWzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_X4a-hsWzEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_X4a-h8WzEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_X4a-iMWzEfGABfjmYN8Ntg" points="[0, 159, -473, 0]$[474, 159, 1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lLHuMMW0EfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lLHuMcW0EfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_mNGlE8WzEfGABfjmYN8Ntg" type="4001" element="_mM_QaMWzEfGABfjmYN8Ntg" source="_zWf5s8WyEfGABfjmYN8Ntg" target="_mNF-AMWzEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_mNGlF8WzEfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mNGlGMWzEfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mNGlGcWzEfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mNGlGsWzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mNGlG8WzEfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mNGlHMWzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_mNGlFMWzEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_mNGlFcWzEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_mNGlFsWzEfGABfjmYN8Ntg" points="[0, 254, -160, 0]$[160, 254, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nNww0MWzEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nNww0cWzEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ri9PeMWzEfGABfjmYN8Ntg" type="4001" element="_ri16w8WzEfGABfjmYN8Ntg" source="_zWddf8WyEfGABfjmYN8Ntg" target="_ri9PcMWzEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_ri92gMWzEfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ri92gcWzEfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ri92gsWzEfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ri92g8WzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ri92hMWzEfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ri92hcWzEfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ri9PecWzEfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ri9PesWzEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ri9Pe8WzEfGABfjmYN8Ntg" points="[0, 331, -340, 0]$[340, 331, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yFJxIMWzEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yFJxIcWzEfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_MjR1yMW0EfGABfjmYN8Ntg" type="4001" element="_MjLIGMW0EfGABfjmYN8Ntg" source="_zWhH08WyEfGABfjmYN8Ntg" target="_MjR1wMW0EfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_MjR1zMW0EfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MjR1zcW0EfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MjSc0MW0EfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MjSc0cW0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MjSc0sW0EfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MjSc08W0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_MjR1ycW0EfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_MjR1ysW0EfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_MjR1y8W0EfGABfjmYN8Ntg" points="[0, 31, 180, -37]$[-184, 31, -4, -37]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MjSc1MW0EfGABfjmYN8Ntg" id="(0.5,0.5064377682403434) custom"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MjSc1cW0EfGABfjmYN8Ntg" id="(0.5,0.5064377682403434) custom"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ZG0O1cW0EfGABfjmYN8Ntg" type="4001" element="_ZGsTH8W0EfGABfjmYN8Ntg" source="_zWerk8WyEfGABfjmYN8Ntg" target="_ZGznwMW0EfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_ZG0O2cW0EfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZG0O2sW0EfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ZG0O28W0EfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZG0O3MW0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ZG0O3cW0EfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZG0O3sW0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ZG0O1sW0EfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ZG0O18W0EfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZG0O2MW0EfGABfjmYN8Ntg" points="[0, 493, 320, 0]$[-321, 493, -1, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aF_M0MW0EfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_aF_M0cW0EfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_cFXDlcW0EfGABfjmYN8Ntg" type="4001" element="_cFPu5MW0EfGABfjmYN8Ntg" source="_zWf5s8WyEfGABfjmYN8Ntg" target="_cFWcgMW0EfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_cFXDmcW0EfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cFXDmsW0EfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_cFXDm8W0EfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cFXDnMW0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_cFXqoMW0EfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cFXqocW0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_cFXDlsW0EfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_cFXDl8W0EfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cFXDmMW0EfGABfjmYN8Ntg" points="[0, 102, 141, -33]$[-142, 102, -1, -33]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cFXqosW0EfGABfjmYN8Ntg" id="(0.5,0.6090297790585975) custom"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cFXqo8W0EfGABfjmYN8Ntg" id="(0.5,0.6090297790585975) custom"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ghMVsMW0EfGABfjmYN8Ntg" type="4001" element="_ghFBDMW0EfGABfjmYN8Ntg" source="_8ilENcWxEfGABfjmYN8Ntg" target="_ghLuoMW0EfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_ghMVtMW0EfGABfjmYN8Ntg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ghMVtcW0EfGABfjmYN8Ntg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ghMVtsW0EfGABfjmYN8Ntg" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ghMVt8W0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ghMVuMW0EfGABfjmYN8Ntg" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ghMVucW0EfGABfjmYN8Ntg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ghMVscW0EfGABfjmYN8Ntg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ghMVssW0EfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ghMVs8W0EfGABfjmYN8Ntg" points="[0, 630, 119, 0]$[-121, 630, -2, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_h0_f4MW0EfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_h0_f4cW0EfGABfjmYN8Ntg" id="(0.5, 0.0)"/>
+        </edges>
       </data>
     </ownedAnnotationEntries>
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_ZdBB8MWsEfGABfjmYN8Ntg" source="DANNOTATION_CUSTOMIZATION_KEY">
       <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_ZdBB8cWsEfGABfjmYN8Ntg"/>
     </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_8iPtAMWxEfGABfjmYN8Ntg" name="Operador de misión" width="10" height="5" resizeKind="EAST_WEST">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c3d95592-aa93-407d-ae91-a0692aa750a1"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c3d95592-aa93-407d-ae91-a0692aa750a1"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#3f5e1dd1-c3c9-4527-a14b-dd8c7ecddd93"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#90dbc2b9-a485-4031-973f-a21e9c3c6783"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_8iQ7JsWxEfGABfjmYN8Ntg" x="50" y="50" height="50" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_8iQUEsWxEfGABfjmYN8Ntg" outgoingEdges="_S78dg8WzEfGABfjmYN8Ntg" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c3d95592-aa93-407d-ae91-a0692aa750a1"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c3d95592-aa93-407d-ae91-a0692aa750a1"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#3f5e1dd1-c3c9-4527-a14b-dd8c7ecddd93"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#90dbc2b9-a485-4031-973f-a21e9c3c6783"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_8iQUFMWxEfGABfjmYN8Ntg" width="1" height="1">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c3d95592-aa93-407d-ae91-a0692aa750a1"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c3d95592-aa93-407d-ae91-a0692aa750a1"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#3f5e1dd1-c3c9-4527-a14b-dd8c7ecddd93"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#90dbc2b9-a485-4031-973f-a21e9c3c6783"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_8iQUFcWxEfGABfjmYN8Ntg" showIcon="false" labelPosition="node" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/handlelifeline.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="__BKKAMWyEfGABfjmYN8Ntg" name="Planificar adquisiciones" width="10" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#1eb6c94c-4126-4c5c-a3d9-3cd438ca1a26"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#1eb6c94c-4126-4c5c-a3d9-3cd438ca1a26"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#433ae1b4-0b1c-433d-8be3-6823379e5b5d"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="__BKKA8WyEfGABfjmYN8Ntg" x="50" y="110" height="48" width="100"/>
+          <ownedStyle xmi:type="diagram:Square" uid="__BKKAcWyEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_ghDy3cW0EfGABfjmYN8Ntg" incomingEdges="_ghFBDMW0EfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#316ac266-3872-464b-a971-989564b12d32"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#316ac266-3872-464b-a971-989564b12d32"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ghScUMW0EfGABfjmYN8Ntg" x="95" y="730" height="65" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_F9aKcMWzEfGABfjmYN8Ntg" name="Distribuir productos" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#71cd7785-dac9-4f82-abed-329cd4330fa0"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#71cd7785-dac9-4f82-abed-329cd4330fa0"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#6a255db2-fe8c-4be7-92b7-13acfd14b4e0"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_F9aKc8WzEfGABfjmYN8Ntg" x="50" y="741" height="44" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_F9aKccWzEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_ghDy3sW0EfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_8iQUE8WxEfGABfjmYN8Ntg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="128,128,128" labelPosition="node" width="1" height="40">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_8iQUEMWxEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="10" height="5" color="198,230,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@conditionnalStyles.0/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_8iQUFsWxEfGABfjmYN8Ntg" name="Estación terrena" width="10" height="5" resizeKind="EAST_WEST">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#4e9b6c05-4271-452f-a6f7-b4a1c252b313"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#4e9b6c05-4271-452f-a6f7-b4a1c252b313"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#cf299f78-445b-4427-8312-a347a4f9cca4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#d535c6ba-075d-42cd-b2a2-084e745a2280"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_8iQ7J8WxEfGABfjmYN8Ntg" x="169" y="50" height="50" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_8iQ7IsWxEfGABfjmYN8Ntg" outgoingEdges="_X4TCycWzEfGABfjmYN8Ntg _ghFBDMW0EfGABfjmYN8Ntg" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#4e9b6c05-4271-452f-a6f7-b4a1c252b313"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#4e9b6c05-4271-452f-a6f7-b4a1c252b313"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#cf299f78-445b-4427-8312-a347a4f9cca4"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#d535c6ba-075d-42cd-b2a2-084e745a2280"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_8iQ7JMWxEfGABfjmYN8Ntg" width="1" height="1">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#4e9b6c05-4271-452f-a6f7-b4a1c252b313"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#4e9b6c05-4271-452f-a6f7-b4a1c252b313"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#cf299f78-445b-4427-8312-a347a4f9cca4"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#d535c6ba-075d-42cd-b2a2-084e745a2280"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_8iQ7JcWxEfGABfjmYN8Ntg" showIcon="false" labelPosition="node" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/handlelifeline.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_S772bsWzEfGABfjmYN8Ntg" incomingEdges="_S78dg8WzEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#efb07d7f-7421-4b57-881f-07725652a6d8"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#efb07d7f-7421-4b57-881f-07725652a6d8"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_S8JRwMWzEfGABfjmYN8Ntg" x="214" y="167" height="79" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_8ikAoMWyEfGABfjmYN8Ntg" name="Establecer contacto" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#f490a774-8bf7-42ca-af3f-ec2459d318e0"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#f490a774-8bf7-42ca-af3f-ec2459d318e0"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#447e7e2b-1ae3-449d-ae24-3688d2774c5e"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_8iknssWyEfGABfjmYN8Ntg" x="169" y="183" height="45" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_8iknsMWyEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_S772b8WzEfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_cFN5tsW0EfGABfjmYN8Ntg" incomingEdges="_cFPu5MW0EfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#9c57070e-9da1-475e-9bf4-66889a15ffb4"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#9c57070e-9da1-475e-9bf4-66889a15ffb4"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_cFdKMMW0EfGABfjmYN8Ntg" x="214" y="656" height="54" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_dbMOEMW0EfGABfjmYN8Ntg" name="Establecer contacto" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#42686c0d-2dde-452f-a95e-fe686060c88d"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#42686c0d-2dde-452f-a95e-fe686060c88d"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#447e7e2b-1ae3-449d-ae24-3688d2774c5e"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_dbM1IMW0EfGABfjmYN8Ntg" x="169" y="667" height="30" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_dbMOEcW0EfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_cFN5t8W0EfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_8iQ7I8WxEfGABfjmYN8Ntg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="128,128,128" labelPosition="node" width="1" height="40">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_8iQ7IMWxEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="10" height="5" color="198,230,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@conditionnalStyles.0/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_zWG4IsWyEfGABfjmYN8Ntg" name="COMMS - Firmware de radio" width="15" height="5" resizeKind="EAST_WEST">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#746cf744-f839-4d53-b7bc-3ec291e7823a"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#746cf744-f839-4d53-b7bc-3ec291e7823a"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#329150e0-5eee-4b42-81ad-ed6fe4335971"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#c6baab40-4936-461d-a515-4bda2b2212ce"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_zWIGQcWyEfGABfjmYN8Ntg" x="285" y="50" height="50" width="150"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWG4JcWyEfGABfjmYN8Ntg" outgoingEdges="_mM_QaMWzEfGABfjmYN8Ntg _cFPu5MW0EfGABfjmYN8Ntg" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#746cf744-f839-4d53-b7bc-3ec291e7823a"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#746cf744-f839-4d53-b7bc-3ec291e7823a"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#329150e0-5eee-4b42-81ad-ed6fe4335971"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#c6baab40-4936-461d-a515-4bda2b2212ce"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWG4J8WyEfGABfjmYN8Ntg" width="1" height="1">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#746cf744-f839-4d53-b7bc-3ec291e7823a"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#746cf744-f839-4d53-b7bc-3ec291e7823a"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#329150e0-5eee-4b42-81ad-ed6fe4335971"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#c6baab40-4936-461d-a515-4bda2b2212ce"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_zWG4KMWyEfGABfjmYN8Ntg" showIcon="false" labelPosition="node" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/handlelifeline.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_X4TCtsWzEfGABfjmYN8Ntg" incomingEdges="_X4TCycWzEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#dcb9736e-370b-4b6a-a2ef-f910a22f07ae"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#dcb9736e-370b-4b6a-a2ef-f910a22f07ae"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_X4geEMWzEfGABfjmYN8Ntg" x="355" y="259" height="83" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_CcwHIMWzEfGABfjmYN8Ntg" name="Recibir telecomandos" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#9bb3fd86-793a-4695-aa20-11679481f2b3"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#9bb3fd86-793a-4695-aa20-11679481f2b3"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#0885ac4f-825f-4607-9e19-787aa78a84ec"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_CcwuMsWzEfGABfjmYN8Ntg" x="310" y="275" height="42" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_CcwuMMWzEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_X4TCt8WzEfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_ZGrr-MW0EfGABfjmYN8Ntg" incomingEdges="_ZGsTH8W0EfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#d8bf291f-5df8-4cd2-8cea-c15425eeb45c"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#d8bf291f-5df8-4cd2-8cea-c15425eeb45c"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ZG6VcMW0EfGABfjmYN8Ntg" x="355" y="593" height="51" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_HqiaoMWzEfGABfjmYN8Ntg" name="Descargar telemetría e imágenes" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#5ff64e40-a1b4-46f9-90c4-c55fdcdddb65"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#5ff64e40-a1b4-46f9-90c4-c55fdcdddb65"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#ac56d48e-fe90-4e16-85ce-9665f70fca44"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_Hqiao8WzEfGABfjmYN8Ntg" x="310" y="602" height="30" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_HqiaocWzEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_ZGrr-cW0EfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_zWG4JsWyEfGABfjmYN8Ntg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="128,128,128" labelPosition="node" width="1" height="40">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_zWG4I8WyEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="15" height="5" color="150,177,218">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@conditionnalStyles.1/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_zWHfN8WyEfGABfjmYN8Ntg" name="ADCS - Control de actitud" width="15" height="5" resizeKind="EAST_WEST">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#973c5139-7f48-47dd-a8b9-ac5df8afaed3"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#973c5139-7f48-47dd-a8b9-ac5df8afaed3"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#028182dc-9565-4604-bf2a-4b1c2c6707bf"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#ac5d5f65-9fae-485c-bd40-a659d2116ed0"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_zWIGQ8WyEfGABfjmYN8Ntg" x="445" y="50" height="50" width="150"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWHfOsWyEfGABfjmYN8Ntg" outgoingEdges="_ri16w8WzEfGABfjmYN8Ntg" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#973c5139-7f48-47dd-a8b9-ac5df8afaed3"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#973c5139-7f48-47dd-a8b9-ac5df8afaed3"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#028182dc-9565-4604-bf2a-4b1c2c6707bf"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#ac5d5f65-9fae-485c-bd40-a659d2116ed0"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWHfPMWyEfGABfjmYN8Ntg" width="1" height="1">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#973c5139-7f48-47dd-a8b9-ac5df8afaed3"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#973c5139-7f48-47dd-a8b9-ac5df8afaed3"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#028182dc-9565-4604-bf2a-4b1c2c6707bf"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#ac5d5f65-9fae-485c-bd40-a659d2116ed0"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_zWHfPcWyEfGABfjmYN8Ntg" showIcon="false" labelPosition="node" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/handlelifeline.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_mM-pX8WzEfGABfjmYN8Ntg" incomingEdges="_mM_QaMWzEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#dfaccfc9-e07f-4729-a0b2-c463d4338937"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#dfaccfc9-e07f-4729-a0b2-c463d4338937"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_mNN50MWzEfGABfjmYN8Ntg" x="515" y="354" height="68" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_ASM7IMWzEfGABfjmYN8Ntg" name="Controlar actitud" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#09db8722-06e2-4bfa-8ea0-cbf2437e9b1e"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#09db8722-06e2-4bfa-8ea0-cbf2437e9b1e"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#7eb70250-10e5-4f75-9b34-b3e975ef829e"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ASNiMMWzEfGABfjmYN8Ntg" x="470" y="364" height="45" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_ASM7IcWzEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_mM-pYMWzEfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_zWHfO8WyEfGABfjmYN8Ntg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="128,128,128" labelPosition="node" width="1" height="40">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_zWHfOMWyEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="15" height="5" color="150,177,218">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@conditionnalStyles.1/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_zWHfMMWyEfGABfjmYN8Ntg" name="OBC - Software de vuelo" width="15" height="5" resizeKind="EAST_WEST">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#145e609e-6da4-4942-938b-224263fa93e4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#145e609e-6da4-4942-938b-224263fa93e4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#564cf1de-0024-4a61-b416-2ba69a737ee2"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#e6c776f0-fdb0-499f-bc6c-03bdafe7ef62"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_zWIGQsWyEfGABfjmYN8Ntg" x="605" y="50" height="50" width="150"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWHfM8WyEfGABfjmYN8Ntg" outgoingEdges="_ZGsTH8W0EfGABfjmYN8Ntg" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#145e609e-6da4-4942-938b-224263fa93e4"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#145e609e-6da4-4942-938b-224263fa93e4"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#564cf1de-0024-4a61-b416-2ba69a737ee2"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#e6c776f0-fdb0-499f-bc6c-03bdafe7ef62"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWHfNcWyEfGABfjmYN8Ntg" width="1" height="1">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#145e609e-6da4-4942-938b-224263fa93e4"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#145e609e-6da4-4942-938b-224263fa93e4"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#564cf1de-0024-4a61-b416-2ba69a737ee2"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#e6c776f0-fdb0-499f-bc6c-03bdafe7ef62"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_zWHfNsWyEfGABfjmYN8Ntg" showIcon="false" labelPosition="node" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/handlelifeline.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_MjKhAMW0EfGABfjmYN8Ntg" incomingEdges="_MjLIGMW0EfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#50ad3a13-a72e-4ca7-9166-ba08abea3d7f"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#50ad3a13-a72e-4ca7-9166-ba08abea3d7f"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_MjYjcMW0EfGABfjmYN8Ntg" x="675" y="508" height="73" width="10"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BYWq4MWzEfGABfjmYN8Ntg" name="Almacenar datos de carga útil" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#3406d8a7-35f5-45cc-842a-be2341cbf710"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#3406d8a7-35f5-45cc-842a-be2341cbf710"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#fd22fc04-bd26-4413-813e-ec28c84f12e6"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_BYXR8cWzEfGABfjmYN8Ntg" x="630" y="524" height="43" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_BYWq4cWzEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_MjKhAcW0EfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_zWHfNMWyEfGABfjmYN8Ntg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="128,128,128" labelPosition="node" width="1" height="40">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_zWHfMcWyEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="15" height="5" color="150,177,218">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@conditionnalStyles.1/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_zWGREMWyEfGABfjmYN8Ntg" name="Payload Camera - Controlador de cámara" width="15" height="5" resizeKind="EAST_WEST">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c781e3e1-4611-4a9a-8636-de9909a9793e"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c781e3e1-4611-4a9a-8636-de9909a9793e"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#19b59803-4054-4de0-abe7-d9bd0b59965b"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#5da71c6c-40ea-4b6b-a887-4f2d1b2a2bde"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_zWIGQMWyEfGABfjmYN8Ntg" x="785" y="50" height="50" width="150"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWGRE8WyEfGABfjmYN8Ntg" outgoingEdges="_MjLIGMW0EfGABfjmYN8Ntg" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c781e3e1-4611-4a9a-8636-de9909a9793e"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c781e3e1-4611-4a9a-8636-de9909a9793e"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#19b59803-4054-4de0-abe7-d9bd0b59965b"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#5da71c6c-40ea-4b6b-a887-4f2d1b2a2bde"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_zWG4IMWyEfGABfjmYN8Ntg" width="1" height="1">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c781e3e1-4611-4a9a-8636-de9909a9793e"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:InstanceRole" href="AndesSat.capella#c781e3e1-4611-4a9a-8636-de9909a9793e"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#19b59803-4054-4de0-abe7-d9bd0b59965b"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#5da71c6c-40ea-4b6b-a887-4f2d1b2a2bde"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_zWG4IcWyEfGABfjmYN8Ntg" showIcon="false" labelPosition="node" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/handlelifeline.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='endOfLifeDF']"/>
+        </ownedBorderedNodes>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_ri16sMWzEfGABfjmYN8Ntg" incomingEdges="_ri16w8WzEfGABfjmYN8Ntg" width="1" height="3" resizeKind="NSEW">
+          <target xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#1f69a4a1-4671-4efc-b043-d0f40cd09598"/>
+          <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:Execution" href="AndesSat.capella#1f69a4a1-4671-4efc-b043-d0f40cd09598"/>
+          <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_rjCvAMWzEfGABfjmYN8Ntg" x="856" y="431" height="70" width="9"/>
+          <ownedBorderedNodes xmi:type="diagram:DNode" uid="_DXml0MWzEfGABfjmYN8Ntg" name="Adquirir imagen" width="10" height="3" resizeKind="NSEW">
+            <target xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#20b51447-b7dc-4f3c-b624-bd3ef840a40a"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:StateFragment" href="AndesSat.capella#20b51447-b7dc-4f3c-b624-bd3ef840a40a"/>
+            <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalFunction" href="AndesSat.capella#5ca02981-25df-4032-93ef-4699053a8127"/>
+            <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_DXnM4MWzEfGABfjmYN8Ntg" x="810" y="448" height="38" width="100"/>
+            <ownedStyle xmi:type="diagram:Square" uid="_DXml0cWzEfGABfjmYN8Ntg" showIcon="false" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" width="10" height="3" color="197,255,166">
+              <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']/@style"/>
+            </ownedStyle>
+            <actualMapping xmi:type="description_1:StateMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@borderedNodeMappings[name='InteractionStateFunction']"/>
+          </ownedBorderedNodes>
+          <ownedStyle xmi:type="diagram:Square" uid="_ri16scWzEfGABfjmYN8Ntg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" width="1" height="3" color="197,255,166">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']/@conditionnalStyles.1/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@borderedNodeMappings[name='Execution%20DF']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_zWGRFMWyEfGABfjmYN8Ntg" showIcon="false" borderSize="1" borderSizeComputationExpression="1" borderColor="128,128,128" labelPosition="node" width="1" height="40">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@borderedNodeMappings[name='default%20execution%20DF']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_zWGREcWyEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="15" height="5" color="150,177,218">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']/@conditionnalStyles.1/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@nodeMappings[name='Instancerole%20Mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_S78dg8WzEfGABfjmYN8Ntg" name="Plan de contacto" sourceNode="_8iQUEsWxEfGABfjmYN8Ntg" targetNode="_S772bsWzEfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#8469480f-1149-490f-b579-c96c781da112"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#8469480f-1149-490f-b579-c96c781da112"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#0af375b6-b3de-44d1-96d8-67c44171cfeb"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#ec96b76c-031f-4156-8910-01d18606772e"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#ff567d90-cb22-4574-ae0a-99c521741fa1"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_S8CkEMWzEfGABfjmYN8Ntg" y="167" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_S78dhMWzEfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_S78dhcWzEfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_X4TCycWzEfGABfjmYN8Ntg" name="Telecomandos" sourceNode="_8iQ7IsWxEfGABfjmYN8Ntg" targetNode="_X4TCtsWzEfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#6ce5d28f-201d-4691-a610-5d406a1797e4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#6ce5d28f-201d-4691-a610-5d406a1797e4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#14d23742-14ea-430e-bbb2-90d15f9cb9bf"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#59cc2270-5fbd-4c5e-95de-70224583cb84"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#c77be592-ac47-47b9-ae1c-e46fe3352a35"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_X4ZwYMWzEfGABfjmYN8Ntg" y="259" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_X4TpwMWzEfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_X4TpwcWzEfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_mM_QaMWzEfGABfjmYN8Ntg" name="Orden de apuntamiento" sourceNode="_zWG4JcWyEfGABfjmYN8Ntg" targetNode="_mM-pX8WzEfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#af402aea-eeed-4246-8a80-a414cb4bc8b2"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#af402aea-eeed-4246-8a80-a414cb4bc8b2"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#bab71fe9-98b6-46cf-b838-0c5ef20489fe"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#ae71658b-eb1d-47ab-9d03-b2268a5b152b"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#e9f51d92-af32-45f2-9e84-ae37b3c66232"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_mNFW8MWzEfGABfjmYN8Ntg" y="354" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_mM_QacWzEfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_mM_QasWzEfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ri16w8WzEfGABfjmYN8Ntg" name="Apuntamiento listo" sourceNode="_zWHfOsWyEfGABfjmYN8Ntg" targetNode="_ri16sMWzEfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#0f5c3fa0-6bbf-4a8e-a90b-f67b41ee288b"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#0f5c3fa0-6bbf-4a8e-a90b-f67b41ee288b"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#f8e6e518-2979-46ef-8564-77c211fbe9ad"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#0b694498-abc7-44ea-b1c1-75a4dd6a9fda"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#e29e1e5f-0242-426f-baaa-9c08d07af6e7"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ri8BUMWzEfGABfjmYN8Ntg" y="431" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ri16xMWzEfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ri16xcWzEfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_MjLIGMW0EfGABfjmYN8Ntg" name="Imagen cruda" sourceNode="_zWGRE8WyEfGABfjmYN8Ntg" targetNode="_MjKhAMW0EfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#3a6e3306-9b60-4e45-8cc2-8fff5c82c4ed"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#3a6e3306-9b60-4e45-8cc2-8fff5c82c4ed"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#13a4189c-811b-4bd6-a935-9b5d29727a12"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#344b08c9-61c2-4307-8bc7-147aa94333f7"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#39f690ea-287b-4853-930e-3361203a4b2c"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_MjQnoMW0EfGABfjmYN8Ntg" y="508" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_MjLIGcW0EfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_MjLIGsW0EfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ZGsTH8W0EfGABfjmYN8Ntg" name="Datos almacenados" sourceNode="_zWHfM8WyEfGABfjmYN8Ntg" targetNode="_ZGrr-MW0EfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#9a9835bc-4905-43fd-8460-1a4216e7a117"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#9a9835bc-4905-43fd-8460-1a4216e7a117"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#e2e6e3dd-5d32-45ac-8985-b738c695fee5"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#538f8537-d1f7-4bfb-bf34-782c9597aa33"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#9f67066a-bd0d-44b4-a72a-3d7dd29bd94d"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ZGxykMW0EfGABfjmYN8Ntg" y="593" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ZGsTIMW0EfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ZGsTIcW0EfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_cFPu5MW0EfGABfjmYN8Ntg" name="Imágenes (bajada)" sourceNode="_zWG4JcWyEfGABfjmYN8Ntg" targetNode="_cFN5tsW0EfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#e590d136-a7e7-479e-8f74-3cb744867afe"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#e590d136-a7e7-479e-8f74-3cb744867afe"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#ee688455-5853-40ec-a60e-78f160d7ce47"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#3b662c93-3a9c-4ab6-ad6d-38814db19297"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#862168bf-35b0-4b74-afba-a0c7fa0d5c6e"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_cFV1cMW0EfGABfjmYN8Ntg" y="656" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_cFPu5cW0EfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_cFPu5sW0EfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ghFBDMW0EfGABfjmYN8Ntg" name="Imágenes" sourceNode="_8iQ7IsWxEfGABfjmYN8Ntg" targetNode="_ghDy3cW0EfGABfjmYN8Ntg">
+      <target xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#65eb813d-207d-4915-b0b6-a30481298e98"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:SequenceMessage" href="AndesSat.capella#65eb813d-207d-4915-b0b6-a30481298e98"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#db9953f9-c937-4993-b21b-316def0487d8"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.interaction:MessageEnd" href="AndesSat.capella#3d0c668a-d12c-41ec-8b7a-3441abbe0bac"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="AndesSat.capella#0913c228-eb0f-43e7-bde6-13f5b3702627"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ghKggMW0EfGABfjmYN8Ntg" y="730" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ghFBDcW0EfGABfjmYN8Ntg" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ghFBDsW0EfGABfjmYN8Ntg" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer/@edgeMappings[name='Basic%20message%20mapping%20DF']"/>
+    </ownedDiagramElements>
     <description xmi:type="description_1:SequenceDiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']"/>
     <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.kitalpha.ad.integration.sirius/description/ad.odesign#//@ownedViewpoints[name='ad']/@ownedRepresentations[name='AD%20diagram']/@filters[name='ModelExtensionFilter']"/>
     <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_Zc8wgcWsEfGABfjmYN8Ntg"/>
