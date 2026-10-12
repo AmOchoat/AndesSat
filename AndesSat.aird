@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:concern="http://www.eclipse.org/sirius/diagram/description/concern/1.1.0" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/sequence/description/2.0.0" xmlns:description_2="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:filter="http://www.eclipse.org/sirius/diagram/description/filter/1.1.0" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:org.polarsys.capella.core.data.capellacommon="http://www.polarsys.org/capella/core/common/7.0.0" xmlns:org.polarsys.capella.core.data.cs="http://www.polarsys.org/capella/core/cs/7.0.0" xmlns:org.polarsys.capella.core.data.ctx="http://www.polarsys.org/capella/core/ctx/7.0.0" xmlns:org.polarsys.capella.core.data.fa="http://www.polarsys.org/capella/core/fa/7.0.0" xmlns:org.polarsys.capella.core.data.interaction="http://www.polarsys.org/capella/core/interaction/7.0.0" xmlns:org.polarsys.capella.core.data.la="http://www.polarsys.org/capella/core/la/7.0.0" xmlns:org.polarsys.capella.core.data.oa="http://www.polarsys.org/capella/core/oa/7.0.0" xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/7.0.0" xmlns:sequence="http://www.eclipse.org/sirius/diagram/sequence/2.0.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/diagram/description/concern/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/concern http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/sequence/description/2.0.0 http://www.eclipse.org/sirius/diagram/sequence/2.0.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/filter/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/filter http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:concern="http://www.eclipse.org/sirius/diagram/description/concern/1.1.0" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/sequence/description/2.0.0" xmlns:description_2="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:filter="http://www.eclipse.org/sirius/diagram/description/filter/1.1.0" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:org.polarsys.capella.core.data.capellacommon="http://www.polarsys.org/capella/core/common/7.0.0" xmlns:org.polarsys.capella.core.data.cs="http://www.polarsys.org/capella/core/cs/7.0.0" xmlns:org.polarsys.capella.core.data.ctx="http://www.polarsys.org/capella/core/ctx/7.0.0" xmlns:org.polarsys.capella.core.data.epbs="http://www.polarsys.org/capella/core/epbs/7.0.0" xmlns:org.polarsys.capella.core.data.fa="http://www.polarsys.org/capella/core/fa/7.0.0" xmlns:org.polarsys.capella.core.data.interaction="http://www.polarsys.org/capella/core/interaction/7.0.0" xmlns:org.polarsys.capella.core.data.la="http://www.polarsys.org/capella/core/la/7.0.0" xmlns:org.polarsys.capella.core.data.oa="http://www.polarsys.org/capella/core/oa/7.0.0" xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/7.0.0" xmlns:sequence="http://www.eclipse.org/sirius/diagram/sequence/2.0.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/diagram/description/concern/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/concern http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/sequence/description/2.0.0 http://www.eclipse.org/sirius/diagram/sequence/2.0.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/filter/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/filter http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
   <viewpoint:DAnalysis uid="__Z4lEMPbEfGKZIP70Y47nQ" selectedViews="_BcyQ8MPcEfGKZIP70Y47nQ _BhOsEMPcEfGKZIP70Y47nQ _Bpmk8MPcEfGKZIP70Y47nQ _BqBbsMPcEfGKZIP70Y47nQ _BqRTUMPcEfGKZIP70Y47nQ _BrW4cMPcEfGKZIP70Y47nQ _BrzkYMPcEfGKZIP70Y47nQ" version="15.4.1.202403191723">
     <semanticResources>AndesSat.afm</semanticResources>
     <semanticResources>AndesSat.capella</semanticResources>
@@ -58,6 +58,10 @@
     </ownedViews>
     <ownedViews xmi:type="viewpoint:DView" uid="_BqBbsMPcEfGKZIP70Y47nQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_KwbpMMXiEfGABfjmYN8Ntg" name="[EAB] Arquitectura EPBS" repPath="#_KwZ0AMXiEfGABfjmYN8Ntg" changeId="1791772163001">
+        <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']"/>
+        <target xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItemPkg" href="AndesSat.capella#c34e2cf1-76e7-4760-b9b4-a94ba483d64e"/>
+      </ownedRepresentationDescriptors>
     </ownedViews>
     <ownedViews xmi:type="viewpoint:DView" uid="_BqRTUMPcEfGKZIP70Y47nQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']"/>
@@ -19648,4 +19652,489 @@
     <activatedLayers xmi:type="description_2:Layer" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/common.odesign#//@ownedViewpoints[name='Common']/@ownedRepresentations[name='Component%20Exchanges%20Scenario']/@defaultLayer"/>
     <target xmi:type="org.polarsys.capella.core.data.interaction:Scenario" href="AndesSat.capella#350a9b80-c675-4be9-82d1-13378d08cff3"/>
   </sequence:SequenceDDiagram>
+  <diagram:DSemanticDiagram uid="_KwZ0AMXiEfGABfjmYN8Ntg">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_KwdeYMXiEfGABfjmYN8Ntg" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_KwdeYcXiEfGABfjmYN8Ntg" type="Sirius" element="_KwZ0AMXiEfGABfjmYN8Ntg" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_m0z58MXiEfGABfjmYN8Ntg" type="2002" element="_m0xdsMXiEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_m0z588XiEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_m0z59MXiEfGABfjmYN8Ntg" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_hIT0sMXjEfGABfjmYN8Ntg" type="3007" element="_hIPjQMXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_hIT0s8XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_hIT0tMXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_hIUbwsXjEfGABfjmYN8Ntg" type="3003" element="_hIPjQcXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_hIUbw8XjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hIUbxMXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_hIT0scXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hIT0ssXjEfGABfjmYN8Ntg" x="195" y="34" width="132" height="71"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_hIT0tcXjEfGABfjmYN8Ntg" type="3007" element="_hIQKUcXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_hIUbwMXjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_hIUbwcXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_hIUbxcXjEfGABfjmYN8Ntg" type="3003" element="_hIQKUsXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_hIUbxsXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hIUbx8XjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_hIT0tsXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hIT0t8XjEfGABfjmYN8Ntg" x="35" y="34" width="132" height="71"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_m0z59cXiEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_m0z59sXiEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_m0z58cXiEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_m0z58sXiEfGABfjmYN8Ntg" x="20" y="60"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_o0XW4MXiEfGABfjmYN8Ntg" type="2002" element="_o0U6oMXiEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_o0XW48XiEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_o0XW5MXiEfGABfjmYN8Ntg" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_oHrakMXjEfGABfjmYN8Ntg" type="3007" element="_oHnJIMXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_oHrak8XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_oHralMXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_oHsBpcXjEfGABfjmYN8Ntg" type="3003" element="_oHnwMMXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_oHsBpsXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oHsBp8XjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_oHrakcXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oHraksXjEfGABfjmYN8Ntg" x="35" y="34" width="132" height="71"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_oHsBoMXjEfGABfjmYN8Ntg" type="3007" element="_oHoXQMXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_oHsBo8XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_oHsBpMXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_oHsBqMXjEfGABfjmYN8Ntg" type="3003" element="_oHoXQcXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_oHsBqcXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oHsBqsXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_oHsBocXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oHsBosXjEfGABfjmYN8Ntg" x="195" y="34" width="132" height="71"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_o0XW5cXiEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_o0XW5sXiEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_o0XW4cXiEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_o0XW4sXiEfGABfjmYN8Ntg" x="20" y="320"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_q6_FIMXiEfGABfjmYN8Ntg" type="2002" element="_q68o4MXiEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_q6_FI8XiEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_q6_FJMXiEfGABfjmYN8Ntg" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_jmXLgMXjEfGABfjmYN8Ntg" type="3007" element="_jmUIMMXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_jmXLg8XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_jmXLhMXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_jmXykMXjEfGABfjmYN8Ntg" type="3003" element="_jmUvQMXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_jmXykcXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jmXyksXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_jmXLgcXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jmXLgsXjEfGABfjmYN8Ntg" x="35" y="34" width="132" height="71"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_jmXLhcXjEfGABfjmYN8Ntg" type="3007" element="_jmUvQsXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_jmXLiMXjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_jmXLicXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_jmXyk8XjEfGABfjmYN8Ntg" type="3003" element="_jmUvQ8XjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_jmXylMXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jmXylcXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_jmXLhsXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jmXLh8XjEfGABfjmYN8Ntg" x="195" y="34" width="132" height="71"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_q6_FJcXiEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_q6_FJsXiEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_q6_FIcXiEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q6_FIsXiEfGABfjmYN8Ntg" x="20" y="190"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_r-vBIMXiEfGABfjmYN8Ntg" type="2002" element="_r-tL8MXiEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_r-vBI8XiEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_r-vBJMXiEfGABfjmYN8Ntg" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_sGYr1MXjEfGABfjmYN8Ntg" type="3007" element="_sGWPkMXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_sGYr18XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_sGYr2MXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_sGZS5cXjEfGABfjmYN8Ntg" type="3003" element="_sGWPkcXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_sGZS5sXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sGZS58XjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_sGYr1cXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sGYr1sXjEfGABfjmYN8Ntg" x="195" y="29" width="132" height="71"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_sGZS4MXjEfGABfjmYN8Ntg" type="3007" element="_sGWPk8XjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_sGZS48XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_sGZS5MXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_sGZS6MXjEfGABfjmYN8Ntg" type="3003" element="_sGW2oMXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_sGZS6cXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sGZS6sXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_sGZS4cXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sGZS4sXjEfGABfjmYN8Ntg" x="25" y="29" width="132" height="71"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_r-vBJcXiEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_r-vBJsXiEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_r-vBIcXiEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_r-vBIsXiEfGABfjmYN8Ntg" x="380" y="190"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_sxy1wMXiEfGABfjmYN8Ntg" type="2002" element="_sxvycMXiEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_sxy1w8XiEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_sxy1xMXiEfGABfjmYN8Ntg" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_sxy1xcXiEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_sxy1xsXiEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_sxy1wcXiEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sxy1wsXiEfGABfjmYN8Ntg" x="380" y="320"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Coli4MXjEfGABfjmYN8Ntg" type="2002" element="_CojtsMXjEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_Coli48XjEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_ComJ8MXjEfGABfjmYN8Ntg" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_l9YGMMXjEfGABfjmYN8Ntg" type="3007" element="_l9T0wMXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_l9YGM8XjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_l9YGNMXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_l9YtQMXjEfGABfjmYN8Ntg" type="3003" element="_l9T0wcXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_l9YtQcXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l9YtQsXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_l9YGMcXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l9YGMsXjEfGABfjmYN8Ntg" x="25" y="34" width="132" height="71"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_l9YGNcXjEfGABfjmYN8Ntg" type="3007" element="_l9Ub0cXjEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_l9YGOMXjEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_l9YGOcXjEfGABfjmYN8Ntg" y="5"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_l9YtQ8XjEfGABfjmYN8Ntg" type="3003" element="_l9Ub0sXjEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_l9YtRMXjEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l9YtRcXjEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_l9YGNsXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_l9YGN8XjEfGABfjmYN8Ntg" x="195" y="34" width="132" height="71"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_ComJ8cXjEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_ComJ8sXjEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Coli4cXjEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Coli4sXjEfGABfjmYN8Ntg" x="380" y="60"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_gvkvIMXkEfGABfjmYN8Ntg" type="2002" element="_gvgdsMXkEfGABfjmYN8Ntg">
+          <children xmi:type="notation:Node" xmi:id="_gvkvI8XkEfGABfjmYN8Ntg" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_gvkvJMXkEfGABfjmYN8Ntg" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_kUeZQMXkEfGABfjmYN8Ntg" type="3007" element="_kUY5sMXkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUfAUMXkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUfAUcXkEfGABfjmYN8Ntg" x="-12" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUwtIMXkEfGABfjmYN8Ntg" type="3005" element="_kUY5scXkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUwtIcXkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUwtIsXkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUeZQcXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUeZQsXkEfGABfjmYN8Ntg" x="45" y="44" width="50" height="14"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kUkf4MXkEfGABfjmYN8Ntg" type="3007" element="_kUZgwMXkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUkf48XkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUkf5MXkEfGABfjmYN8Ntg" x="-12" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUwtI8XkEfGABfjmYN8Ntg" type="3005" element="_kUZgwcXkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUwtJMXkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUwtJcXkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUkf4cXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUkf4sXkEfGABfjmYN8Ntg" x="137" y="51" width="50" height="14"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kUmVEMXkEfGABfjmYN8Ntg" type="3007" element="_kUZgw8XkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUmVE8XkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUmVFMXkEfGABfjmYN8Ntg" x="-12" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUxUMMXkEfGABfjmYN8Ntg" type="3005" element="_kUZgxMXkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUxUMcXkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUxUMsXkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUmVEcXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUmVEsXkEfGABfjmYN8Ntg" x="227" y="51" width="50" height="14"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kUoKQMXkEfGABfjmYN8Ntg" type="3007" element="_kUaH0MXkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUoxUMXkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUoxUcXkEfGABfjmYN8Ntg" x="-12" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUxUM8XkEfGABfjmYN8Ntg" type="3005" element="_kUaH0cXkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUxUNMXkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUxUNcXkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUoKQcXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUoKQsXkEfGABfjmYN8Ntg" x="317" y="51" width="50" height="14"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kUqmgMXkEfGABfjmYN8Ntg" type="3007" element="_kUaH08XkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUqmg8XkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUqmhMXkEfGABfjmYN8Ntg" x="-8" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUxUNsXkEfGABfjmYN8Ntg" type="3005" element="_kUaH1MXkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUxUN8XkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUxUOMXkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUqmgcXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUqmgsXkEfGABfjmYN8Ntg" x="397" y="51" width="50" height="14"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kUsbsMXkEfGABfjmYN8Ntg" type="3007" element="_kUaH1sXkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUsbs8XkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUtCwMXkEfGABfjmYN8Ntg" x="-8" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUxUOcXkEfGABfjmYN8Ntg" type="3005" element="_kUaH18XkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUxUOsXkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUxUO8XkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUsbscXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUsbssXkEfGABfjmYN8Ntg" x="477" y="51" width="50" height="14"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kUuQ4MXkEfGABfjmYN8Ntg" type="3007" element="_kUau4cXkEfGABfjmYN8Ntg">
+              <children xmi:type="notation:Node" xmi:id="_kUu38MXkEfGABfjmYN8Ntg" type="5003">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kUu38cXkEfGABfjmYN8Ntg" x="-8" y="-14"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kUxUPMXkEfGABfjmYN8Ntg" type="3005" element="_kUau4sXkEfGABfjmYN8Ntg">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kUxUPcXkEfGABfjmYN8Ntg" fontName="Segoe UI"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUxUPsXkEfGABfjmYN8Ntg"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kUuQ4cXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kUuQ4sXkEfGABfjmYN8Ntg" x="557" y="51" width="50" height="14"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_gvkvJcXkEfGABfjmYN8Ntg"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_gvkvJsXkEfGABfjmYN8Ntg"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_gvkvIcXkEfGABfjmYN8Ntg" fontName="Segoe UI" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gvkvIsXkEfGABfjmYN8Ntg" x="20" y="460" width="703" height="113"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_KwdeYsXiEfGABfjmYN8Ntg"/>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_KweFcMXiEfGABfjmYN8Ntg" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_KweFccXiEfGABfjmYN8Ntg"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_m0xdsMXiEfGABfjmYN8Ntg" name="[COTSCI] Placa EPS">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#456ce395-9706-48e1-bb12-6177b8ab5ae5"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#456ce395-9706-48e1-bb12-6177b8ab5ae5"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#ce9ef310-8e11-48cc-8243-8677cefbbfbe"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_m0xdscXiEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_hIPjQMXjEfGABfjmYN8Ntg" name="Placa EPS" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#dec1fd8d-fe10-4169-977f-18200c919365"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#dec1fd8d-fe10-4169-977f-18200c919365"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_hIPjQcXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" labelPosition="node" width="-1" height="-1" color="255,252,183">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_hIQKUcXjEfGABfjmYN8Ntg" name="EPS - Firmware EPS" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#0ab31b85-79b0-464d-aec0-3ca52c871878"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#0ab31b85-79b0-464d-aec0-3ca52c871878"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_hIQKUsXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="-1" height="-1" color="150,177,218">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_o0U6oMXiEfGABfjmYN8Ntg" name="[COTSCI] Placa OBC">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#2f727137-c070-4637-ac4b-c811ba7225b1"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#2f727137-c070-4637-ac4b-c811ba7225b1"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#e3b889f5-7841-4593-8eb5-4b8e64596473"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_o0U6ocXiEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_oHnJIMXjEfGABfjmYN8Ntg" name="OBC - Software de vuelo" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#e6c776f0-fdb0-499f-bc6c-03bdafe7ef62"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#e6c776f0-fdb0-499f-bc6c-03bdafe7ef62"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_oHnwMMXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="-1" height="-1" color="150,177,218">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_oHoXQMXjEfGABfjmYN8Ntg" name="Placa OBC" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#fb9263a8-d262-4c34-8d3d-144d6ef7164e"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#fb9263a8-d262-4c34-8d3d-144d6ef7164e"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_oHoXQcXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" labelPosition="node" width="-1" height="-1" color="255,252,183">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_q68o4MXiEfGABfjmYN8Ntg" name="[COTSCI] Placa ADCS">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#4c9f9449-9521-416f-ae7e-f4d17842e474"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#4c9f9449-9521-416f-ae7e-f4d17842e474"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#ea1cb252-7c3a-469d-8fd4-8ed2344b1b59"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_q68o4cXiEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_jmUIMMXjEfGABfjmYN8Ntg" name="ADCS - Control de actitud" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#ac5d5f65-9fae-485c-bd40-a659d2116ed0"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#ac5d5f65-9fae-485c-bd40-a659d2116ed0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_jmUvQMXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="-1" height="-1" color="150,177,218">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_jmUvQsXjEfGABfjmYN8Ntg" name="Placa ADCS" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#42d96a7e-ebcc-4e9a-859a-2c708280e727"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#42d96a7e-ebcc-4e9a-859a-2c708280e727"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_jmUvQ8XjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" labelPosition="node" width="-1" height="-1" color="255,252,183">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_r-tL8MXiEfGABfjmYN8Ntg" name="[COTSCI] Transceptor">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#8051adc2-e22e-42b3-a612-89ba8cc7d5a7"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#8051adc2-e22e-42b3-a612-89ba8cc7d5a7"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#9ecdb895-4157-4cb3-88fd-d44ee3dec735"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_r-tL8cXiEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_sGWPkMXjEfGABfjmYN8Ntg" name="Transceptor" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#0eb11636-c1b2-40b3-b3e9-fd1cc2298900"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#0eb11636-c1b2-40b3-b3e9-fd1cc2298900"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_sGWPkcXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" labelPosition="node" width="-1" height="-1" color="255,252,183">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_sGWPk8XjEfGABfjmYN8Ntg" name="COMMS - Firmware de radio" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#c6baab40-4936-461d-a515-4bda2b2212ce"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#c6baab40-4936-461d-a515-4bda2b2212ce"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_sGW2oMXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="-1" height="-1" color="150,177,218">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_sxvycMXiEfGABfjmYN8Ntg" name="[COTSCI] Estructura">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#3fb786e2-63f6-4356-99e1-1241ef3a71e7"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#3fb786e2-63f6-4356-99e1-1241ef3a71e7"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#190aab1b-2fc3-4f04-b421-472d7ade6bb0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_sxwZgMXiEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_CojtsMXjEfGABfjmYN8Ntg" name="[COTSCI] Módulo cámara">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#5b533ac6-38af-4212-9e53-272be11e49de"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#5b533ac6-38af-4212-9e53-272be11e49de"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#32560faa-b117-43ad-9bb2-3f1aa404bf54"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_CojtscXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_l9T0wMXjEfGABfjmYN8Ntg" name="Payload Camera - Controlador de cámara" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#5da71c6c-40ea-4b6b-a887-4f2d1b2a2bde"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#5da71c6c-40ea-4b6b-a887-4f2d1b2a2bde"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_l9T0wcXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="74,74,151" labelPosition="node" width="-1" height="-1" color="150,177,218">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_l9Ub0cXjEfGABfjmYN8Ntg" name="Módulo cámara" width="7" height="7" resizeKind="NSEW">
+        <target xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#8637408d-f2d2-460f-aba3-3444c0971566"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.pa:PhysicalComponent" href="AndesSat.capella#8637408d-f2d2-460f-aba3-3444c0971566"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_l9Ub0sXjEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="123,105,79" labelPosition="node" width="-1" height="-1" color="255,252,183">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalComponentInCI%20mapping']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_gvgdsMXkEfGABfjmYN8Ntg" name="[NDICI] Cableado">
+      <target xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#17b7bf44-625c-4b48-aafe-1d886b7109c4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.cs:Part" href="AndesSat.capella#17b7bf44-625c-4b48-aafe-1d886b7109c4"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem" href="AndesSat.capella#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_gvgdscXkEfGABfjmYN8Ntg" borderSize="1" borderSizeComputationExpression="1" borderColor="69,69,69" backgroundStyle="GradientTopToBottom" backgroundColor="249,248,245" foregroundColor="242,238,225">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']"/>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUY5sMXkEfGABfjmYN8Ntg" name="Power harness" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#e7fc5f23-4b77-453a-84ed-c798c922f4ef"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#e7fc5f23-4b77-453a-84ed-c798c922f4ef"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUY5scXkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUZgwMXkEfGABfjmYN8Ntg" name="Power harness" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#1b846610-0cf0-41bc-b137-ffd36f485f85"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#1b846610-0cf0-41bc-b137-ffd36f485f85"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUZgwcXkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUZgw8XkEfGABfjmYN8Ntg" name="Power harness" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#d3805577-59fe-4dd8-b16e-3fd795f9f96e"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#d3805577-59fe-4dd8-b16e-3fd795f9f96e"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUZgxMXkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUaH0MXkEfGABfjmYN8Ntg" name="Power harness" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#bd527640-7db6-413b-b569-ac6ea8507e8f"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#bd527640-7db6-413b-b569-ac6ea8507e8f"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUaH0cXkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUaH08XkEfGABfjmYN8Ntg" name="Bus de datos" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#3c7bd02f-286c-480c-82d7-4c1e06051c92"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#3c7bd02f-286c-480c-82d7-4c1e06051c92"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUaH1MXkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUaH1sXkEfGABfjmYN8Ntg" name="Bus de datos" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#b3a609c1-1ce7-4720-b28f-1781a1e5e887"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#b3a609c1-1ce7-4720-b28f-1781a1e5e887"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUaH18XkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNode" uid="_kUau4cXkEfGABfjmYN8Ntg" name="Bus de datos" width="5" height="5">
+        <target xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#81a54d59-43ae-4467-bc04-7579532fbfdd"/>
+        <semanticElements xmi:type="org.polarsys.capella.core.data.cs:PhysicalLink" href="AndesSat.capella#81a54d59-43ae-4467-bc04-7579532fbfdd"/>
+        <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kUau4sXkEfGABfjmYN8Ntg" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/PhysicalLink.svg">
+          <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='CI%20container%20mapping']/@subNodeMappings[name='PhysicalLinkInCI%20mapping']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <description xmi:type="description_2:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']"/>
+    <activatedFilters xmi:type="filter:CompositeFilterDescription" href="platform:/plugin/org.polarsys.kitalpha.ad.integration.sirius/description/ad.odesign#//@ownedViewpoints[name='ad']/@ownedRepresentations[name='AD%20diagram']/@filters[name='ModelExtensionFilter']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_KwZ0AcXiEfGABfjmYN8Ntg"/>
+    <activatedLayers xmi:type="description_2:Layer" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/EPBS.odesign#//@ownedViewpoints[name='EPBS%20architecture']/@ownedRepresentations[name='EPBS%20Architecture%20Blank']/@defaultLayer"/>
+    <target xmi:type="org.polarsys.capella.core.data.epbs:ConfigurationItemPkg" href="AndesSat.capella#c34e2cf1-76e7-4760-b9b4-a94ba483d64e"/>
+  </diagram:DSemanticDiagram>
 </xmi:XMI>

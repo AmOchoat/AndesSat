@@ -3100,12 +3100,97 @@
       <ownedConfigurationItemPkg xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItemPkg"
           id="c34e2cf1-76e7-4760-b9b4-a94ba483d64e" name="Structure">
         <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="3ddf01a7-7db5-4e72-8300-20b2c7da895e"
-            name="System" abstractType="#d1b835ca-d385-42a9-b818-82b2cccdc22f"/>
+            name="AndesSat" abstractType="#d1b835ca-d385-42a9-b818-82b2cccdc22f"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="456ce395-9706-48e1-bb12-6177b8ab5ae5"
+            name="Placa EPS" abstractType="#ce9ef310-8e11-48cc-8243-8677cefbbfbe"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="2f727137-c070-4637-ac4b-c811ba7225b1"
+            name="Placa OBC" abstractType="#e3b889f5-7841-4593-8eb5-4b8e64596473"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="4c9f9449-9521-416f-ae7e-f4d17842e474"
+            name="Placa ADCS" abstractType="#ea1cb252-7c3a-469d-8fd4-8ed2344b1b59"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="8051adc2-e22e-42b3-a612-89ba8cc7d5a7"
+            name="Transceptor" abstractType="#9ecdb895-4157-4cb3-88fd-d44ee3dec735"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="3fb786e2-63f6-4356-99e1-1241ef3a71e7"
+            name="Estructura" abstractType="#190aab1b-2fc3-4f04-b421-472d7ade6bb0"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="5b533ac6-38af-4212-9e53-272be11e49de"
+            name="Módulo cámara" abstractType="#32560faa-b117-43ad-9bb2-3f1aa404bf54"/>
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="17b7bf44-625c-4b48-aafe-1d886b7109c4"
+            name="Cableado" abstractType="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
         <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
-            id="d1b835ca-d385-42a9-b818-82b2cccdc22f" name="System" kind="SystemCI">
+            id="d1b835ca-d385-42a9-b818-82b2cccdc22f" name="AndesSat" kind="SystemCI">
           <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
               id="c1e77b0b-8a40-457f-a592-bb3d173fbcb5" targetElement="#513d9236-5fe3-4873-9ca5-b7598d320343"
               sourceElement="#d1b835ca-d385-42a9-b818-82b2cccdc22f"/>
+        </ownedConfigurationItems>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="ce9ef310-8e11-48cc-8243-8677cefbbfbe" name="Placa EPS" kind="COTSCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="df24e7d5-4d52-48a4-b6a6-f71cba9dc568" targetElement="#dec1fd8d-fe10-4169-977f-18200c919365"
+              sourceElement="#ce9ef310-8e11-48cc-8243-8677cefbbfbe"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="3304731a-5b48-48b6-bef3-d3967e0519db" targetElement="#0ab31b85-79b0-464d-aec0-3ca52c871878"
+              sourceElement="#ce9ef310-8e11-48cc-8243-8677cefbbfbe"/>
+        </ownedConfigurationItems>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="e3b889f5-7841-4593-8eb5-4b8e64596473" name="Placa OBC" kind="COTSCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="2348c187-b3bd-44cb-8b52-7c1c27573919" targetElement="#e6c776f0-fdb0-499f-bc6c-03bdafe7ef62"
+              sourceElement="#e3b889f5-7841-4593-8eb5-4b8e64596473"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="649f5162-972f-47b3-b339-340b6cc383cb" targetElement="#fb9263a8-d262-4c34-8d3d-144d6ef7164e"
+              sourceElement="#e3b889f5-7841-4593-8eb5-4b8e64596473"/>
+        </ownedConfigurationItems>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="ea1cb252-7c3a-469d-8fd4-8ed2344b1b59" name="Placa ADCS" kind="COTSCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="c797425a-3142-41a7-9ea6-918d41c5c8cb" targetElement="#ac5d5f65-9fae-485c-bd40-a659d2116ed0"
+              sourceElement="#ea1cb252-7c3a-469d-8fd4-8ed2344b1b59"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="db9d35ea-1db4-442e-befd-df892c7c3ec3" targetElement="#42d96a7e-ebcc-4e9a-859a-2c708280e727"
+              sourceElement="#ea1cb252-7c3a-469d-8fd4-8ed2344b1b59"/>
+        </ownedConfigurationItems>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="9ecdb895-4157-4cb3-88fd-d44ee3dec735" name="Transceptor" kind="COTSCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="7a0cb964-36e3-4bc5-b7c2-f217c9f29959" targetElement="#0eb11636-c1b2-40b3-b3e9-fd1cc2298900"
+              sourceElement="#9ecdb895-4157-4cb3-88fd-d44ee3dec735"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="538b93e9-761a-44da-a762-60b1e5a3e901" targetElement="#c6baab40-4936-461d-a515-4bda2b2212ce"
+              sourceElement="#9ecdb895-4157-4cb3-88fd-d44ee3dec735"/>
+        </ownedConfigurationItems>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="190aab1b-2fc3-4f04-b421-472d7ade6bb0" name="Estructura" kind="COTSCI"/>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="32560faa-b117-43ad-9bb2-3f1aa404bf54" name="Módulo cámara" kind="COTSCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="052b2679-ac73-4d62-b3f5-6a111d02791d" targetElement="#5da71c6c-40ea-4b6b-a887-4f2d1b2a2bde"
+              sourceElement="#32560faa-b117-43ad-9bb2-3f1aa404bf54"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="a6512c6a-837d-42ed-ac83-36a6c23244f5" targetElement="#8637408d-f2d2-460f-aba3-3444c0971566"
+              sourceElement="#32560faa-b117-43ad-9bb2-3f1aa404bf54"/>
+        </ownedConfigurationItems>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="df6b654c-524b-463e-a9b1-9f78110039f0" name="Cableado" kind="NDICI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="c3089889-9d27-4834-9607-ea388faeb5b8" targetElement="#e7fc5f23-4b77-453a-84ed-c798c922f4ef"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="d8a15cef-f14b-437c-8613-835629e5e630" targetElement="#1b846610-0cf0-41bc-b137-ffd36f485f85"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="821d50d5-f12d-4613-aba0-92d983eb1c47" targetElement="#d3805577-59fe-4dd8-b16e-3fd795f9f96e"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="08843665-e915-43ed-8646-10296ee39e51" targetElement="#bd527640-7db6-413b-b569-ac6ea8507e8f"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="77ae75ce-7ae6-4d8d-ad63-b1a4b55553d5" targetElement="#3c7bd02f-286c-480c-82d7-4c1e06051c92"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="e7cca81d-600f-49be-a834-6d40de6882ed" targetElement="#b3a609c1-1ce7-4720-b28f-1781a1e5e887"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="6fd19a72-d85e-4070-8a44-04003ac66a5f" targetElement="#81a54d59-43ae-4467-bc04-7579532fbfdd"
+              sourceElement="#df6b654c-524b-463e-a9b1-9f78110039f0"/>
         </ownedConfigurationItems>
       </ownedConfigurationItemPkg>
       <ownedPhysicalArchitectureRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArchitectureRealization"
